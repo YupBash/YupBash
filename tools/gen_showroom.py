@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gen_frame import CW, css, flakes  # noqa: E402
+from anim import end, late, typed  # noqa: E402
 
 P = Path(__file__).resolve().parent.parent / "src"
 
@@ -172,8 +173,8 @@ def showroom():
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{h}" viewBox="0 0 840 {h}">
 {css(h)}{anim}
 <rect width="840" height="{h}" fill="#0b0d10"/>
-<text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> ./showroom --spin board</text>
-{"".join(frames)}
+{typed(32, "showroom")}
+{late("".join(frames), end("showroom") + 0.2)}
 {flakes(6, h)}
 </svg>
 """

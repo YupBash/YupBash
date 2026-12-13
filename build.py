@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parent
 SRC, OUT = ROOT / "src", ROOT / "assets"
 FONT = ROOT / "fonts" / "JetBrainsMono-Regular.ttf"
 MARKER = "/*FONT*/"
+LIGHT = {"#0b0d10": "#f4f7fa", "#d9dde3": "#16243a", "#6b7480": "#75839a", "#8fd3ff": "#2a74b8"}
+LIGHT_SNOW = "<style>.f{fill:#a8bfd6}</style></svg>"
 EXTRA = "".join(chr(c) for c in range(0x20, 0x7F)) + "█░→·✕"
 
 
@@ -46,14 +48,18 @@ def main():
     files = sorted(SRC.glob("*.svg"))
     sources = {f.name: f.read_text() for f in files}
     face = font_face(used_chars(sources.values()))
-    OUT.mkdir(exist_ok=True)
-    for old in OUT.glob("*.svg"):
+    (OUT / "light").mkdir(parents=True, exist_ok=True)
+    for old in list(OUT.glob("*.svg")) + list(OUT.glob("light/*.svg")):
         old.unlink()
     for name, s in sources.items():
         if MARKER not in s:
             raise SystemExit(f"{name}: missing {MARKER} marker")
         out = s.replace(MARKER, face)
         (OUT / name).write_text(out)
+        light = out
+        for dark, day in LIGHT.items():
+            light = light.replace(dark, day)
+        (OUT / "light" / name).write_text(light.replace("</svg>", LIGHT_SNOW))
         print(f"built assets/{name} ({len(out) // 1024} KB)")
 
 

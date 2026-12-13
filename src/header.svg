@@ -8,7 +8,10 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
 <path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v238h-840z"/>
 <text x="34" y="58" xml:space="preserve" style="font-size:24px"> ____           _____ _    _ </text>

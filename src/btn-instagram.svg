@@ -8,10 +8,13 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
 <rect width="840" height="40" fill="#0b0d10"/>
-<text class="d" x="34.0" y="26" xml:space="preserve">instagram → </text>
-<text class="a" x="134.8" y="26" xml:space="preserve">@yupbash</text>
-<text class="f" x="25" y="-6" opacity="0.8" style="animation-duration:9.5s;animation-delay:-6.2s">*</text>
+<g class="late" style="animation-delay:8.39s"><text class="d" x="34.0" y="26" xml:space="preserve">instagram → </text>
+<text class="a" x="134.8" y="26" xml:space="preserve">@yupbash</text></g>
+<text class="f" x="19" y="-6" opacity="0.6" style="animation-duration:13.0s;animation-delay:-1.9s">.</text>
 </svg>

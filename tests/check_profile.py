@@ -13,6 +13,7 @@ README = ROOT / "README.md"
 SVG = "{http://www.w3.org/2000/svg}"
 
 PALETTE = {"#0b0d10", "#d9dde3", "#6b7480", "#8fd3ff"}
+LIGHT_PALETTE = {"#f4f7fa", "#16243a", "#75839a", "#2a74b8", "#a8bfd6"}
 PRIVATE_FILE = ROOT / ".private-names"  # local only, never committed
 PRIVATE = PRIVATE_FILE.read_text().split() if PRIVATE_FILE.exists() else []
 RPG = ["quest", "inventory", "player", "xp", "level up"]
@@ -34,7 +35,9 @@ def check(name, ok, detail=""):
 
 
 def svgs():
-    return sorted(ASSETS.glob("*.svg")) if ASSETS.is_dir() else []
+    if not ASSETS.is_dir():
+        return []
+    return sorted(ASSETS.glob("*.svg")) + sorted(ASSETS.glob("light/*.svg"))
 
 
 def text_chars(root):
@@ -80,7 +83,8 @@ def run():
             missing = {c for c in text_chars(root) if ord(c) not in cmap}
             check("test_glyph_coverage", not missing, f"{n}: {sorted(missing)}")
         colors = {c.lower() for c in re.findall(r"#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b", src)}
-        check("test_palette_only", colors <= PALETTE, f"{n}: {sorted(colors - PALETTE)}")
+        pal = LIGHT_PALETTE if f.parent.name == "light" else PALETTE
+        check("test_palette_only", colors <= pal, f"{f.parent.name}/{n}: {sorted(colors - pal)}")
         if "@keyframes" in src:
             check("test_reduced_motion", "prefers-reduced-motion" in src, n)
 
@@ -102,8 +106,13 @@ def run():
         hrefs = set(re.findall(r'href="([^"]+)"', md))
         check("test_readme_links", hrefs == LINKS, f"extra={sorted(hrefs - LINKS)} missing={sorted(LINKS - hrefs)}")
         for f in files:
-            check("test_readme_links", f"assets/{f.name}" in md, f"{f.name} not referenced")
-        check("test_readme_links", not re.search(r"(/>|</a>)\s+<(a|img)", md), "whitespace between stacked images")
+            rel = f.relative_to(ROOT).as_posix()
+            check("test_readme_links", f"./{rel}?" in md, f"{rel} not referenced")
+        dark = {f.name for f in files if f.parent == ASSETS}
+        light = {f.name for f in files if f.parent.name == "light"}
+        check("test_light_variants", dark == light, f"missing light: {sorted(dark - light)}")
+        check("test_light_variants", md.count('media="(prefers-color-scheme: light)"') == len(dark), "one <source> per block")
+        check("test_readme_links", not re.search(r"(/>|</a>|</picture>)\s+<(a|img|picture)", md), "whitespace between stacked images")
 
     if failures:
         print("\n".join("FAIL " + x for x in failures))

@@ -5,10 +5,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gen_frame import CW, css, flakes  # noqa: E402
+from anim import end, late, typed  # noqa: E402
 
 P = Path(__file__).resolve().parent.parent / "src"
 X = 34
-PROMPT = '<tspan class="a">bash@peak:~$</tspan> '
 
 EXTRA_CSS = """<style>
 .cell{opacity:0;animation:pop .25s ease-out forwards}
@@ -34,10 +34,6 @@ def block(h, body, snow=5, extra=False):
 """
 
 
-def cmd(y, command):
-    return f'<text x="{X}" y="{y}" xml:space="preserve">{PROMPT}{esc(command)}</text>'
-
-
 def line(y, text, cls="", x=X):
     c = f' class="{cls}"' if cls else ""
     return f'<text{c} x="{x:.1f}" y="{y}" xml:space="preserve">{esc(text)}</text>'
@@ -45,8 +41,8 @@ def line(y, text, cls="", x=X):
 
 def whoami():
     return block(96, "\n".join([
-        cmd(32, "whoami"),
-        line(60, "just a random guy who likes building what he likes."),
+        typed(32, "whoami"),
+        late(line(60, "just a random guy who likes building what he likes."), end("whoami") + 0.15),
     ]), snow=4)
 
 
@@ -89,12 +85,16 @@ def bar(x, y, label, pct, start):
 
 
 def stack():
-    rows = [cmd(32, "./drop-in --line=powder"), line(58, "loading profile ...... ok", "d")]
+    t = end("stack")
+    out = []
     for i, (lab, pct) in enumerate(LANGS):
         col, r = divmod(i, 3)
-        rows.append(bar(X + col * 420, 90 + r * 26, lab, pct, 0.3 + i * 0.25))
-    rows.append(line(181, "tools", x=X + 24))
-    rows.append(tools_row(160))
+        out.append(bar(X + col * 420, 90 + r * 26, lab, pct, t + 0.5 + i * 0.15))
+    tools = line(181, "tools", x=X + 24) + tools_row(160)
+    rows = [typed(32, "stack"),
+            late(line(58, "loading profile ...... ok", "d"), t + 0.15),
+            late("\n".join(out), t + 0.45),
+            late(tools, t + 1.45)]
     return block(214, "\n".join(rows), snow=6, extra=True)
 
 
@@ -122,41 +122,41 @@ def tools_row(top):
 
 
 def run_header():
-    return block(52, cmd(32, "git log --best-runs"), snow=2)
+    return block(52, typed(32, "run"), snow=2)
 
 
-def run_card(name, desc, lang):
+def run_card(name, desc, lang, i):
     right = 806 - len(lang) * CW
-    return block(84, "\n".join([
+    return block(84, late("\n".join([
         line(30, f"* {name}", "a"),
         f'<text class="a nudge" x="{X + (len(name) + 3) * CW:.1f}" y="30">→</text>',
         line(56, desc, "d", x=X + 2 * CW),
         line(30, lang, "d", x=right),
-    ]), snow=3, extra=True)
+    ]), end("run") + 0.2 + 0.3 * i), snow=3, extra=True)
 
 
 def contact_header():
-    return block(52, cmd(32, "cat contact.txt"), snow=2)
+    return block(52, typed(32, "contact"), snow=2)
 
 
-def contact_row(label, handle):
-    return block(40, "\n".join([
+def contact_row(label, handle, i):
+    return block(40, late("\n".join([
         line(26, f"{label:<10}→ ", "d"),
         line(26, handle, "a", x=X + 12 * CW),
-    ]), snow=1)
+    ]), end("contact") + 0.2 + 0.18 * i), snow=1)
 
 
 BLOCKS = {
     "whoami": whoami,
     "stack": stack,
     "run-header": run_header,
-    "run-geng-fi": lambda: run_card("geng-fi", "youtube music for windows, no browser, ~25 MB of ram", "rust"),
-    "run-bashsite": lambda: run_card("BashSite", "my corner of the internet: yupbash.vip", "html · js"),
+    "run-geng-fi": lambda: run_card("geng-fi", "youtube music for windows, no browser, ~25 MB of ram", "rust", 0),
+    "run-bashsite": lambda: run_card("BashSite", "my corner of the internet: yupbash.vip", "html · js", 1),
     "contact-header": contact_header,
-    "btn-discord": lambda: contact_row("discord", "Bash"),
-    "btn-instagram": lambda: contact_row("instagram", "@yupbash"),
-    "btn-tiktok": lambda: contact_row("tiktok", "@yupbash"),
-    "btn-site": lambda: contact_row("site", "yupbash.vip"),
+    "btn-discord": lambda: contact_row("discord", "Bash", 0),
+    "btn-instagram": lambda: contact_row("instagram", "@yupbash", 1),
+    "btn-tiktok": lambda: contact_row("tiktok", "@yupbash", 2),
+    "btn-site": lambda: contact_row("site", "yupbash.vip", 3),
 }
 
 if __name__ == "__main__":

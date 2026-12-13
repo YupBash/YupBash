@@ -8,7 +8,10 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style><style>
 .cell{opacity:0;animation:pop .25s ease-out forwards}
 @keyframes pop{to{opacity:1}}
@@ -17,11 +20,11 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
 <rect width="840" height="84" fill="#0b0d10"/>
-<text class="a" x="34.0" y="30" xml:space="preserve">* BashSite</text>
+<g class="late" style="animation-delay:7.03s"><text class="a" x="34.0" y="30" xml:space="preserve">* BashSite</text>
 <text class="a nudge" x="126.4" y="30">→</text>
 <text class="d" x="50.8" y="56" xml:space="preserve">my corner of the internet: yupbash.vip</text>
-<text class="d" x="730.4" y="30" xml:space="preserve">html · js</text>
-<text class="f" x="30" y="-6" opacity="0.6" style="animation-duration:11.0s;animation-delay:-4.5s">.</text>
-<text class="f" x="286" y="-6" opacity="0.6" style="animation-duration:10.5s;animation-delay:-7.0s">·</text>
-<text class="f" x="557" y="-6" opacity="0.45" style="animation-duration:8.0s;animation-delay:-3.4s">.</text>
+<text class="d" x="730.4" y="30" xml:space="preserve">html · js</text></g>
+<text class="f" x="24" y="-6" opacity="0.6" style="animation-duration:9.0s;animation-delay:-5.2s">*</text>
+<text class="f" x="299" y="-6" opacity="0.8" style="animation-duration:12.5s;animation-delay:-8.7s">.</text>
+<text class="f" x="562" y="-6" opacity="0.8" style="animation-duration:9.9s;animation-delay:-3.7s">·</text>
 </svg>

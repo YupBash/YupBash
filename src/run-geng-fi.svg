@@ -8,7 +8,10 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style><style>
 .cell{opacity:0;animation:pop .25s ease-out forwards}
 @keyframes pop{to{opacity:1}}
@@ -17,11 +20,11 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
 <rect width="840" height="84" fill="#0b0d10"/>
-<text class="a" x="34.0" y="30" xml:space="preserve">* geng-fi</text>
+<g class="late" style="animation-delay:6.73s"><text class="a" x="34.0" y="30" xml:space="preserve">* geng-fi</text>
 <text class="a nudge" x="118.0" y="30">→</text>
 <text class="d" x="50.8" y="56" xml:space="preserve">youtube music for windows, no browser, ~25 MB of ram</text>
-<text class="d" x="772.4" y="30" xml:space="preserve">rust</text>
-<text class="f" x="33" y="-6" opacity="0.95" style="animation-duration:12.9s;animation-delay:-9.7s">·</text>
-<text class="f" x="290" y="-6" opacity="0.6" style="animation-duration:9.5s;animation-delay:-6.8s">.</text>
-<text class="f" x="579" y="-6" opacity="0.8" style="animation-duration:7.4s;animation-delay:-3.4s">*</text>
+<text class="d" x="772.4" y="30" xml:space="preserve">rust</text></g>
+<text class="f" x="33" y="-6" opacity="0.45" style="animation-duration:13.0s;animation-delay:-12.7s">*</text>
+<text class="f" x="298" y="-6" opacity="0.95" style="animation-duration:9.4s;animation-delay:-0.5s">·</text>
+<text class="f" x="553" y="-6" opacity="0.95" style="animation-duration:9.9s;animation-delay:-2.0s">·</text>
 </svg>
