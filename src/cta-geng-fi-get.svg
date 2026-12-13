@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="62" viewBox="0 0 420 62">
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="54" viewBox="0 0 210 54">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}.k{fill:#0b0d10}.s{fill:#d9dde3}.b{font-weight:700}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,82px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,74px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -13,7 +13,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes late{from{opacity:0}to{opacity:0}}
 @media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
-<rect width="420" height="62" fill="#0b0d10"/>
-<path fill="none" stroke="#6b7480" stroke-opacity=".65" stroke-width="1" d="M0 52 H393.5 A10 10 0 0 0 403.5 42 V0"/><rect x="10.5" y="9.9" width="219.8" height="33.3" rx="6" fill="none" stroke="#8fd3ff" stroke-width="1"/><text class="a b" x="28.0" y="30.0" xml:space="preserve" style="font-size:14px">↓ download for windows</text>
-<text class="f" x="10" y="-6" opacity="0.8" style="animation-duration:8.2s;animation-delay:-5.5s">*</text>
+<rect width="210" height="54" fill="#0b0d10"/>
+<path fill="none" stroke="#6b7480" stroke-opacity=".65" stroke-width="1" d="M-193.5 0 V34 A10 10 0 0 0 -183.5 44 H190.0 A10 10 0 0 0 200.0 34 V0"/><rect x="42.5" y="6.4" width="113.0" height="30.9" rx="6" fill="none" stroke="#8fd3ff" stroke-width="1"/><text class="a b" x="60.0" y="25.0" xml:space="preserve" style="font-size:13px">↓ download</text>
+<text class="f" x="16" y="-6" opacity="0.8" style="animation-duration:12.8s;animation-delay:-10.8s">.</text>
 </svg>
