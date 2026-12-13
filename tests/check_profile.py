@@ -22,6 +22,7 @@ LINKS = {
     "https://www.instagram.com/yupbash",
     "https://www.tiktok.com/@yupbash",
     "https://yupbash.vip",
+    "https://github.com/YupBash",
     "https://github.com/YupBash/geng-fi",
     "https://github.com/YupBash/BashSite",
 }

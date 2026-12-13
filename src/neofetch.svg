@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="318" viewBox="0 0 840 318">
+<style>/*FONT*/
+text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
+.d{fill:#6b7480}.a{fill:#8fd3ff}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,338px)}}
+.g{opacity:0;animation:gust 6s linear infinite}
+@keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
+.c{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
+</style>
+<rect width="840" height="318" fill="#0b0d10"/>
+<text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> neofetch</text>
+<style>@keyframes ty_neofetch{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(67.2px)}}</style>
+<g class="cov" style="animation:ty_neofetch 0.29s steps(8,end) 2.64s backwards"><rect x="143.2" y="17" width="81.6" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="late" style="animation-delay:3.08s"><text x="34" y="64.0" xml:space="preserve" style="font-size:11px">               *?%%%%?*</text><text x="34" y="75.5" xml:space="preserve" style="font-size:11px">          .,+?@@@@@@@@@@@#*.</text><text x="34" y="87.0" xml:space="preserve" style="font-size:11px">          ,%@@@@@@@@@@@@@@@#;</text><text x="34" y="98.5" xml:space="preserve" style="font-size:11px">         ;@@@@@@@@@@@@@@@@@@@*</text><text x="34" y="110.0" xml:space="preserve" style="font-size:11px">        :@@@@@@@@@@@@@@@@@@@@#,</text><text x="34" y="121.5" xml:space="preserve" style="font-size:11px">        #@@@@@@@@@@@@@@@@@@@@@;</text><text x="34" y="133.0" xml:space="preserve" style="font-size:11px">       :@@@@@@@@@@@@@@@#@@@@@@?</text><text x="34" y="144.5" xml:space="preserve" style="font-size:11px">       +@@@@@@@@@%@%#%#%@@@@@@*</text><text x="34" y="156.0" xml:space="preserve" style="font-size:11px">       .@@@@@#,;:+:,:.;;+#@@@@+</text><text x="34" y="167.5" xml:space="preserve" style="font-size:11px">        #@@@@;     ,;   .%@@@@.</text><text x="34" y="179.0" xml:space="preserve" style="font-size:11px">        *#@@@;    .,,    %@@@*</text><text x="34" y="190.5" xml:space="preserve" style="font-size:11px">        .*@@@#.  ,:;:,  +@@@*</text><text x="34" y="202.0" xml:space="preserve" style="font-size:11px">         +@@@@%,. ..  .:#@@@,</text><text x="34" y="213.5" xml:space="preserve" style="font-size:11px">         *#@@@+,;:..,:;;@@@@.</text><text x="34" y="225.0" xml:space="preserve" style="font-size:11px">          ,@@@* .,;;;:,;@@@#.</text><text x="34" y="236.5" xml:space="preserve" style="font-size:11px">          *@@%;;,.,:::;+@@@%</text><text x="34" y="248.0" xml:space="preserve" style="font-size:11px">     ,:;*#@@#;:;;*?+*;;;?@@@%;,..</text><text x="34" y="259.5" xml:space="preserve" style="font-size:11px">       @@@@@@%+:*#;:%*;+*@@@@@@</text><text x="34" y="271.0" xml:space="preserve" style="font-size:11px">          @@@%*+%?++#%**?@@@</text><text x="34" y="282.5" xml:space="preserve" style="font-size:11px">               ?***?%*?</text></g>
+<g class="late" style="animation-delay:3.28s"><text x="330" y="70" xml:space="preserve"><tspan class="a">bash</tspan>@<tspan class="a">yupbash</tspan></text><text class="d" x="330.0" y="92" xml:space="preserve">------------</text><text x="330" y="116" xml:space="preserve"><tspan class="a">os      </tspan>  snow os (winter edition)</text><text x="330" y="138" xml:space="preserve"><tspan class="a">host    </tspan>  yupbash.vip</text><text x="330" y="160" xml:space="preserve"><tspan class="a">shell   </tspan>  bash</text><text x="330" y="182" xml:space="preserve"><tspan class="a">uptime  </tspan>  since aug 2025</text><text x="330" y="204" xml:space="preserve"><tspan class="a">editor  </tspan>  claude code</text><text x="330" y="226" xml:space="preserve"><tspan class="a">langs   </tspan>  rust, python, js</text><text x="330" y="248" xml:space="preserve"><tspan class="a">hobbies </tspan>  snowboard, video games</text><text x="330" y="270" xml:space="preserve"><tspan class="a">status  </tspan>  building stuff</text><rect x="330" y="286" width="26" height="14" fill="#0b0d10" stroke="#6b7480"/><rect x="360" y="286" width="26" height="14" fill="#6b7480" /><rect x="390" y="286" width="26" height="14" fill="#d9dde3" /><rect x="420" y="286" width="26" height="14" fill="#8fd3ff" /></g>
+<text class="f" x="6" y="-6" opacity="0.6" style="animation-duration:9.1s;animation-delay:-0.5s">.</text>
+<text class="f" x="179" y="-6" opacity="0.95" style="animation-duration:7.5s;animation-delay:-3.6s">*</text>
+<text class="f" x="350" y="-6" opacity="0.95" style="animation-duration:7.1s;animation-delay:-5.8s">.</text>
+<text class="f" x="502" y="-6" opacity="0.6" style="animation-duration:8.2s;animation-delay:-3.6s">.</text>
+<text class="f" x="663" y="-6" opacity="0.45" style="animation-duration:12.0s;animation-delay:-1.2s">.</text>
+</svg>

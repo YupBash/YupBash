@@ -6,16 +6,18 @@ timeline (seconds from page load) keeps the session in order.
 from gen_frame import CW
 
 X = 34
-CPS = 0.042                       # seconds per typed character
+CPS = 0.036                       # seconds per typed character
 A, BG = "#8fd3ff", "#0b0d10"
 
 # (key, command, how long its output takes before the next command starts)
 SEQ = [
     ("showroom", "./showroom --spin board", 0.45),
     ("whoami", "whoami", 0.35),
+    ("neofetch", "neofetch", 0.6),
     ("stack", "./drop-in --line=powder", 1.6),
     ("run", "git log --best-runs", 0.6),
-    ("contact", "cat contact.txt", 0.8),
+    ("contact", "cat contact.txt", 1.5),
+    ("exit", "exit", 0.5),
 ]
 
 
@@ -24,7 +26,7 @@ def _timeline():
     for key, command, hold in SEQ:
         end = t + len(command) * CPS
         out[key] = (t, end, command)
-        t = end + 0.25 + hold
+        t = end + 0.2 + hold
     out["footer"] = (t, t, "")
     return out
 

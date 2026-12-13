@@ -14,7 +14,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
 <path fill="#0b0d10" d="M0 0h840v188a12 12 0 0 1-12 12h-816a12 12 0 0 1-12-12z"/>
-<g class="late" style="animation-delay:9.06s"><text x="34" y="30" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> </text><rect class="c" x="143.2" y="18" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="late" style="animation-delay:10.93s"><text x="34" y="30" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> </text><rect class="c" x="143.2" y="18" width="8.4" height="16" fill="#8fd3ff"/></g>
 <text x="0" y="74" xml:space="preserve">                               /\/\                                                                 </text>
 <text x="0" y="90" xml:space="preserve">                              /    \                     /\/\                                       </text>
 <text x="0" y="106" xml:space="preserve">       /\                    /      \  /\               /    \              /\                      </text>

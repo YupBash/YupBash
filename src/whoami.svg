@@ -16,8 +16,8 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <rect width="840" height="96" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> whoami</text>
 <style>@keyframes ty_whoami{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(50.4px)}}</style>
-<g class="cov" style="animation:ty_whoami 0.25s steps(6,end) 2.07s backwards"><rect x="143.2" y="17" width="64.8" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
-<g class="late" style="animation-delay:2.47s"><text x="34.0" y="60" xml:space="preserve">just a random guy who likes building what he likes.</text></g>
+<g class="cov" style="animation:ty_whoami 0.22s steps(6,end) 1.88s backwards"><rect x="143.2" y="17" width="64.8" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="late" style="animation-delay:2.24s"><text x="34.0" y="60" xml:space="preserve">just a random guy who likes building what he likes.</text></g>
 <text class="f" x="24" y="-6" opacity="0.6" style="animation-duration:12.6s;animation-delay:-2.3s">*</text>
 <text class="f" x="234" y="-6" opacity="0.45" style="animation-duration:10.3s;animation-delay:-0.3s">*</text>
 <text class="f" x="437" y="-6" opacity="0.6" style="animation-duration:10.4s;animation-delay:-0.6s">.</text>

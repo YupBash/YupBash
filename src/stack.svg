@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="256" viewBox="0 0 840 256">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,234px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,276px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -19,28 +19,28 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes nudge{50%{transform:translateX(4px)}}
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
-<rect width="840" height="214" fill="#0b0d10"/>
+<rect width="840" height="256" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> ./drop-in --line=powder</text>
 <style>@keyframes ty_stack{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(193.2px)}}</style>
-<g class="cov" style="animation:ty_stack 0.97s steps(23,end) 2.92s backwards"><rect x="143.2" y="17" width="207.6" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
-<g class="late" style="animation-delay:4.03s"><text class="d" x="34.0" y="58" xml:space="preserve">loading profile ...... ok</text></g>
-<g class="late" style="animation-delay:4.33s"><g transform="translate(34.0 77) scale(.85)"><circle cx="9" cy="9" r="6.2" fill="none" stroke="#8fd3ff" stroke-width="1.6"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(0 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(45 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(90 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(135 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(180 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(225 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(270 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(315 9 9)"/><text x="9" y="12.2" style="font-size:9px" fill="#8fd3ff" text-anchor="middle">R</text></g>
+<g class="cov" style="animation:ty_stack 0.83s steps(23,end) 3.73s backwards"><rect x="143.2" y="17" width="207.6" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="late" style="animation-delay:4.71s"><text class="d" x="34.0" y="58" xml:space="preserve">loading profile ...... ok</text></g>
+<g class="late" style="animation-delay:5.01s"><g transform="translate(34.0 77) scale(.85)"><circle cx="9" cy="9" r="6.2" fill="none" stroke="#8fd3ff" stroke-width="1.6"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(0 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(45 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(90 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(135 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(180 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(225 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(270 9 9)"/><rect x="8" y="0.6" width="2" height="2.6" fill="#8fd3ff" transform="rotate(315 9 9)"/><text x="9" y="12.2" style="font-size:9px" fill="#8fd3ff" text-anchor="middle">R</text></g>
 <text x="58.0" y="90" xml:space="preserve">rust       [          ]</text>
 <text class="d" x="259.6" y="90" xml:space="preserve">85%</text>
-<text class="a cell" x="158.8" y="90" style="animation-delay:4.38s">█</text>
-<text class="a cell" x="167.2" y="90" style="animation-delay:4.45s">█</text>
-<text class="a cell" x="175.6" y="90" style="animation-delay:4.52s">█</text>
-<text class="a cell" x="184.0" y="90" style="animation-delay:4.59s">█</text>
-<text class="a cell" x="192.4" y="90" style="animation-delay:4.66s">█</text>
-<text class="a cell" x="200.8" y="90" style="animation-delay:4.73s">█</text>
-<text class="a cell" x="209.2" y="90" style="animation-delay:4.80s">█</text>
-<text class="a cell" x="217.6" y="90" style="animation-delay:4.87s">█</text>
-<text class="a cell" x="226.0" y="90" style="animation-delay:4.94s">█</text>
+<text class="a cell" x="158.8" y="90" style="animation-delay:5.06s">█</text>
+<text class="a cell" x="167.2" y="90" style="animation-delay:5.13s">█</text>
+<text class="a cell" x="175.6" y="90" style="animation-delay:5.20s">█</text>
+<text class="a cell" x="184.0" y="90" style="animation-delay:5.27s">█</text>
+<text class="a cell" x="192.4" y="90" style="animation-delay:5.34s">█</text>
+<text class="a cell" x="200.8" y="90" style="animation-delay:5.41s">█</text>
+<text class="a cell" x="209.2" y="90" style="animation-delay:5.48s">█</text>
+<text class="a cell" x="217.6" y="90" style="animation-delay:5.55s">█</text>
+<text class="a cell" x="226.0" y="90" style="animation-delay:5.62s">█</text>
 <text class="d" x="234.4" y="90">░</text>
 <g transform="translate(34.0 103) scale(.85)"><path fill="#8fd3ff" d="M2 1h14l-1.3 14.3L9 17l-5.7-1.7z"/><text x="9" y="12.6" style="font-size:10px" fill="#0b0d10" text-anchor="middle">5</text></g>
 <text x="58.0" y="116" xml:space="preserve">html       [          ]</text>
 <text class="d" x="259.6" y="116" xml:space="preserve">7%</text>
-<text class="a cell" x="158.8" y="116" style="animation-delay:4.53s">█</text>
+<text class="a cell" x="158.8" y="116" style="animation-delay:5.21s">█</text>
 <text class="d" x="167.2" y="116">░</text>
 <text class="d" x="175.6" y="116">░</text>
 <text class="d" x="184.0" y="116">░</text>
@@ -53,7 +53,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <g transform="translate(34.0 129) scale(.85)"><rect x="1" y="1" width="16" height="16" rx="2.5" fill="#8fd3ff"/><text x="11.3" y="15" style="font-size:7.5px" fill="#0b0d10" text-anchor="middle">JS</text></g>
 <text x="58.0" y="142" xml:space="preserve">javascript [          ]</text>
 <text class="d" x="259.6" y="142" xml:space="preserve">3%</text>
-<text class="a cell" x="158.8" y="142" style="animation-delay:4.68s">█</text>
+<text class="a cell" x="158.8" y="142" style="animation-delay:5.36s">█</text>
 <text class="d" x="167.2" y="142">░</text>
 <text class="d" x="175.6" y="142">░</text>
 <text class="d" x="184.0" y="142">░</text>
@@ -66,7 +66,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <g transform="translate(454.0 77) scale(.85)"><rect x="1.5" y="1.5" width="9.5" height="9.5" rx="3" fill="#8fd3ff"/><rect x="7" y="7" width="9.5" height="9.5" rx="3" fill="none" stroke="#8fd3ff" stroke-width="1.6"/><circle cx="4.6" cy="4.6" r="1.2" fill="#0b0d10"/><circle cx="13.4" cy="13.4" r="1.2" fill="#8fd3ff"/></g>
 <text x="478.0" y="90" xml:space="preserve">python     [          ]</text>
 <text class="d" x="679.6" y="90" xml:space="preserve">2%</text>
-<text class="a cell" x="578.8" y="90" style="animation-delay:4.83s">█</text>
+<text class="a cell" x="578.8" y="90" style="animation-delay:5.51s">█</text>
 <text class="d" x="587.2" y="90">░</text>
 <text class="d" x="595.6" y="90">░</text>
 <text class="d" x="604.0" y="90">░</text>
@@ -79,7 +79,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <g transform="translate(454.0 103) scale(.85)"><path fill="none" stroke="#8fd3ff" stroke-width="1.5" d="M2.4 1.4h13.2l-1.2 13.7L9 16.6l-5.4-1.5z"/><text x="9" y="12.4" style="font-size:10px" fill="#8fd3ff" text-anchor="middle">3</text></g>
 <text x="478.0" y="116" xml:space="preserve">css        [          ]</text>
 <text class="d" x="679.6" y="116" xml:space="preserve">2%</text>
-<text class="a cell" x="578.8" y="116" style="animation-delay:4.98s">█</text>
+<text class="a cell" x="578.8" y="116" style="animation-delay:5.66s">█</text>
 <text class="d" x="587.2" y="116">░</text>
 <text class="d" x="595.6" y="116">░</text>
 <text class="d" x="604.0" y="116">░</text>
@@ -89,16 +89,42 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <text class="d" x="637.6" y="116">░</text>
 <text class="d" x="646.0" y="116">░</text>
 <text class="d" x="654.4" y="116">░</text></g>
-<g class="late" style="animation-delay:5.33s"><text x="58.0" y="181" xml:space="preserve">tools</text><rect x="158.8" y="160" width="144.4" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
-<g transform="translate(169.8 167)"><g stroke="#8fd3ff" stroke-width="1.7" stroke-linecap="round"><line x1="9" y1="9" x2="15.27" y2="10.27"/><line x1="9" y1="9" x2="15.15" y2="14.43"/><line x1="9" y1="9" x2="11.04" y2="15.07"/><line x1="9" y1="9" x2="7.37" y2="17.04"/><line x1="9" y1="9" x2="4.76" y2="13.80"/><line x1="9" y1="9" x2="1.23" y2="11.61"/><line x1="9" y1="9" x2="2.73" y2="7.73"/><line x1="9" y1="9" x2="2.85" y2="3.57"/><line x1="9" y1="9" x2="6.96" y2="2.93"/><line x1="9" y1="9" x2="10.63" y2="0.96"/><line x1="9" y1="9" x2="13.24" y2="4.20"/><line x1="9" y1="9" x2="16.77" y2="6.39"/></g></g>
-<text x="196.8" y="181" xml:space="preserve">claude code</text>
-<rect x="315.2" y="160" width="77.2" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
-<g transform="translate(326.2 167)"><path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/><g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g><g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g></g>
-<text x="353.2" y="181" xml:space="preserve">git</text></g>
-<text class="f" x="6" y="-6" opacity="0.8" style="animation-duration:7.9s;animation-delay:-1.5s">*</text>
-<text class="f" x="147" y="-6" opacity="0.8" style="animation-duration:8.9s;animation-delay:-0.5s">*</text>
-<text class="f" x="289" y="-6" opacity="0.6" style="animation-duration:11.0s;animation-delay:-6.1s">.</text>
-<text class="f" x="431" y="-6" opacity="0.95" style="animation-duration:10.5s;animation-delay:-5.1s">.</text>
-<text class="f" x="573" y="-6" opacity="0.6" style="animation-duration:12.3s;animation-delay:-6.0s">·</text>
-<text class="f" x="689" y="-6" opacity="0.8" style="animation-duration:9.9s;animation-delay:-5.4s">·</text>
+<g class="late" style="animation-delay:5.76s">
+<text x="58.0" y="176" xml:space="preserve">cold resistance [          ]</text>
+<text class="d" x="301.6" y="176" xml:space="preserve">100%</text>
+<text class="a cell" x="200.8" y="176" style="animation-delay:5.86s">█</text>
+<text class="a cell" x="209.2" y="176" style="animation-delay:5.93s">█</text>
+<text class="a cell" x="217.6" y="176" style="animation-delay:6.00s">█</text>
+<text class="a cell" x="226.0" y="176" style="animation-delay:6.07s">█</text>
+<text class="a cell" x="234.4" y="176" style="animation-delay:6.14s">█</text>
+<text class="a cell" x="242.8" y="176" style="animation-delay:6.21s">█</text>
+<text class="a cell" x="251.2" y="176" style="animation-delay:6.28s">█</text>
+<text class="a cell" x="259.6" y="176" style="animation-delay:6.35s">█</text>
+<text class="a cell" x="268.0" y="176" style="animation-delay:6.42s">█</text>
+<text class="a cell" x="276.4" y="176" style="animation-delay:6.49s">█</text>
+
+<text x="478.0" y="176" xml:space="preserve">sleep schedule  [          ]</text>
+<text class="d" x="721.6" y="176" xml:space="preserve">404</text>
+<text class="a cell" x="620.8" y="176" style="animation-delay:6.01s">█</text>
+<text class="d" x="629.2" y="176">░</text>
+<text class="d" x="637.6" y="176">░</text>
+<text class="d" x="646.0" y="176">░</text>
+<text class="d" x="654.4" y="176">░</text>
+<text class="d" x="662.8" y="176">░</text>
+<text class="d" x="671.2" y="176">░</text>
+<text class="d" x="679.6" y="176">░</text>
+<text class="d" x="688.0" y="176">░</text>
+<text class="d" x="696.4" y="176">░</text></g>
+<g class="late" style="animation-delay:6.36s"><text x="58.0" y="223" xml:space="preserve">tools</text><rect x="158.8" y="202" width="144.4" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
+<g transform="translate(169.8 209)"><g stroke="#8fd3ff" stroke-width="1.7" stroke-linecap="round"><line x1="9" y1="9" x2="15.27" y2="10.27"/><line x1="9" y1="9" x2="15.15" y2="14.43"/><line x1="9" y1="9" x2="11.04" y2="15.07"/><line x1="9" y1="9" x2="7.37" y2="17.04"/><line x1="9" y1="9" x2="4.76" y2="13.80"/><line x1="9" y1="9" x2="1.23" y2="11.61"/><line x1="9" y1="9" x2="2.73" y2="7.73"/><line x1="9" y1="9" x2="2.85" y2="3.57"/><line x1="9" y1="9" x2="6.96" y2="2.93"/><line x1="9" y1="9" x2="10.63" y2="0.96"/><line x1="9" y1="9" x2="13.24" y2="4.20"/><line x1="9" y1="9" x2="16.77" y2="6.39"/></g></g>
+<text x="196.8" y="223" xml:space="preserve">claude code</text>
+<rect x="315.2" y="202" width="77.2" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
+<g transform="translate(326.2 209)"><path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/><g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g><g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g></g>
+<text x="353.2" y="223" xml:space="preserve">git</text></g>
+<text class="f" x="23" y="-6" opacity="0.8" style="animation-duration:12.1s;animation-delay:-4.9s">*</text>
+<text class="f" x="171" y="-6" opacity="0.45" style="animation-duration:10.6s;animation-delay:-1.8s">*</text>
+<text class="f" x="286" y="-6" opacity="0.95" style="animation-duration:12.5s;animation-delay:-0.4s">·</text>
+<text class="f" x="429" y="-6" opacity="0.45" style="animation-duration:10.6s;animation-delay:-8.9s">*</text>
+<text class="f" x="568" y="-6" opacity="0.95" style="animation-duration:10.8s;animation-delay:-8.0s">.</text>
+<text class="f" x="692" y="-6" opacity="0.95" style="animation-duration:11.7s;animation-delay:-0.6s">*</text>
 </svg>

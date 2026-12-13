@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="104" viewBox="0 0 840 104">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,104px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,124px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -19,12 +19,16 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes nudge{50%{transform:translateX(4px)}}
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
-<rect width="840" height="84" fill="#0b0d10"/>
-<g class="late" style="animation-delay:7.03s"><text class="a" x="34.0" y="30" xml:space="preserve">* BashSite</text>
+<rect width="840" height="104" fill="#0b0d10"/>
+<g class="late" style="animation-delay:7.54s"><text class="a" x="34.0" y="30" xml:space="preserve">* BashSite</text>
 <text class="a nudge" x="126.4" y="30">→</text>
+<g transform="translate(151.6 19)"><path fill="#8fd3ff" d="M6 0l1.8 3.9 4.2.5-3.1 2.9.8 4.2L6 9.4 2.3 11.5l.8-4.2L0 4.4l4.2-.5z"/></g>
+<text x="168.6" y="30" xml:space="preserve">2</text>
+<text class="d" x="193.8" y="30" xml:space="preserve">[live]</text>
 <text class="d" x="50.8" y="56" xml:space="preserve">my corner of the internet: yupbash.vip</text>
+<text class="d" x="50.8" y="80" xml:space="preserve">#website  #html  #javascript</text>
 <text class="d" x="730.4" y="30" xml:space="preserve">html · js</text></g>
-<text class="f" x="24" y="-6" opacity="0.6" style="animation-duration:9.0s;animation-delay:-5.2s">*</text>
-<text class="f" x="299" y="-6" opacity="0.8" style="animation-duration:12.5s;animation-delay:-8.7s">.</text>
-<text class="f" x="562" y="-6" opacity="0.8" style="animation-duration:9.9s;animation-delay:-3.7s">·</text>
+<text class="f" x="26" y="-6" opacity="0.6" style="animation-duration:10.3s;animation-delay:-10.0s">*</text>
+<text class="f" x="304" y="-6" opacity="0.95" style="animation-duration:12.9s;animation-delay:-9.7s">·</text>
+<text class="f" x="570" y="-6" opacity="0.8" style="animation-duration:9.8s;animation-delay:-2.7s">.</text>
 </svg>
