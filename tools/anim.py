@@ -16,6 +16,7 @@ SEQ = [
     ("neofetch", "neofetch", 0.6),
     ("stack", "./drop-in --line=powder", 1.6),
     ("run", "git log --best-runs", 0.6),
+    ("music", "geng-fi --now-playing", 0.8),
     ("contact", "cat contact.txt", 1.5),
     ("exit", "exit", 0.5),
 ]

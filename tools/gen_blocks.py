@@ -162,6 +162,38 @@ INFO = [("os", "snow os (winter edition)"), ("host", "yupbash.vip"), ("shell", "
         ("hobbies", "snowboard, video games"), ("status", "building stuff")]
 
 
+def flake_svg(x0, top, delay):
+    """Frames of the spinning snowflake, shown one at a time (6 s per turn)."""
+    from gen_flake import FRAMES, frames
+    period, lh = 6.0, 14.8
+    out = []
+    for f, grid in enumerate(frames()):
+        rows = []
+        for r, row in enumerate(grid):
+            parts, cur, buf = [], None, ""
+            for ch, cls in row + [(None, None)]:
+                if ch is None or (cls != cur and buf):
+                    if buf.strip():
+                        parts.append(f'<tspan class="{cur}">{esc(buf)}</tspan>' if cur else esc(buf))
+                    elif buf:
+                        parts.append(buf)
+                    buf = ""
+                if ch is None:
+                    break
+                cur = cls
+                buf += ch
+            body = "".join(parts).rstrip()
+            if body.strip():
+                rows.append(f'<text x="{x0:.1f}" y="{top + r * lh:.1f}" xml:space="preserve" style="font-size:13px">{body}</text>')
+        first = " first" if f == 0 else ""
+        out.append(f'<g class="fl{first}" style="animation-delay:{delay + f * period / FRAMES:.2f}s">{"".join(rows)}</g>')
+    pct = 100 / FRAMES
+    css = (f"<style>.fl{{visibility:hidden;animation:fl {period}s steps(1,end) infinite}}"
+           f"@keyframes fl{{0%{{visibility:visible}}{pct:.4f}%{{visibility:hidden}}100%{{visibility:hidden}}}}"
+           f"@media (prefers-reduced-motion:reduce){{.fl{{animation:none}}.fl.first{{visibility:visible}}}}</style>")
+    return css + "".join(out)
+
+
 def neofetch():
     ix = X
     info = [f'<text x="{X}" y="70" xml:space="preserve"><tspan class="a">bash</tspan>@<tspan class="a">yupbash</tspan></text>',
@@ -171,7 +203,46 @@ def neofetch():
     swatch = "".join(f'<rect x="{ix + j * 30}" y="{116 + len(INFO) * 22 - 8}" width="26" height="14" fill="{c}" {"stroke=" + chr(34) + "#6b7480" + chr(34) if c == "#0b0d10" else ""}/>'
                      for j, c in enumerate(["#0b0d10", "#6b7480", "#d9dde3", "#8fd3ff"]))
     t = end("neofetch")
-    return block(116 + len(INFO) * 22 + 28, "\n".join([typed(32, "neofetch"), late("".join(info) + swatch, t + 0.2)]), snow=5)
+    flake = flake_svg(806 - 37 * 7.8, 60, t + 0.3)
+    return block(116 + len(INFO) * 22 + 28, "\n".join([typed(32, "neofetch"), late("".join(info) + swatch, t + 0.2), late(flake, t + 0.3)]), snow=5)
+
+
+TRACKS = [("come n go", "yeat"), ("kassav", "sim01"), ("babydoll", "dominic fike"), ("dnb", "gemroz")]
+SONG = 6.0  # seconds per track
+
+
+def now_playing():
+    t0 = end("music") + 0.3
+    period = SONG * len(TRACKS)
+    n_cells, bx, by = 48, X + 2 * CW, 108
+    w = n_cells * CW
+    groups = []
+    for i, (title, artist) in enumerate(TRACKS):
+        nt, na = TRACKS[(i + 1) % len(TRACKS)]
+        groups.append(
+            f'<g class="trk" style="animation-delay:{t0 + i * SONG:.2f}s">'
+            f'<text x="{bx:.1f}" y="80" xml:space="preserve">{esc(title)} <tspan class="d">—</tspan> <tspan class="a">{esc(artist)}</tspan></text>'
+            f'<text class="d" x="{bx:.1f}" y="164" xml:space="preserve">next: {esc(nt)} — {esc(na)}</text></g>')
+    pct = 100 / len(TRACKS)
+    return block(186, "\n".join([
+        typed(32, "music"),
+        f"""<style>
+.trk{{visibility:hidden;animation:trk {period}s steps(1,end) infinite}}
+@keyframes trk{{0%{{visibility:visible}}{pct:.3f}%{{visibility:hidden}}100%{{visibility:hidden}}}}
+.prog{{animation:prog {SONG}s linear infinite}}
+@keyframes prog{{from{{transform:translateX(0)}}to{{transform:translateX({w:.1f}px)}}}}
+@media (prefers-reduced-motion:reduce){{.trk{{animation:none}}.trk.first{{visibility:visible}}.prog{{animation:none;transform:translateX({w * 0.4:.1f}px)}}}}
+</style>""",
+        late("".join(
+            [line(56, "▶ now playing", "d", x=bx)]
+            + [g.replace('class="trk"', 'class="trk first"', 1) if k == 0 else g for k, g in enumerate(groups)]
+            + [line(by, "━" * n_cells, "a", x=bx),
+               f'<clipPath id="pb"><rect x="{bx:.1f}" y="{by - 14}" width="{w:.1f}" height="20"/></clipPath>'
+               f'<g clip-path="url(#pb)"><g class="prog" style="animation-delay:{t0:.2f}s">'
+               f'<rect x="{bx:.1f}" y="{by - 14}" width="{w:.1f}" height="20" fill="#0b0d10"/>'
+               f'<text class="d" x="{bx:.1f}" y="{by}" xml:space="preserve">{"─" * n_cells}</text></g></g>',
+               line(136, "|◀    ▶    ▶|", x=bx)]), t0 - 0.2),
+    ]), snow=3)
 
 
 def follow():
@@ -186,6 +257,7 @@ def exit_():
 BLOCKS = {
     "neofetch": neofetch,
     "follow": follow,
+    "now-playing": now_playing,
     "exit": exit_,
     "whoami": whoami,
     "stack": stack,
