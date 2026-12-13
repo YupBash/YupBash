@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,220px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,270px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
 </style>
-<path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v188h-840z"/>
-<text x="34" y="52" style="font-size:16px"> ____    _    ____  _   _ </text>
-<text x="34" y="71" style="font-size:16px">| __ )  / \  / ___|| | | |</text>
-<text x="34" y="90" style="font-size:16px">|  _ \ / _ \ \___ \| |_| |</text>
-<text x="34" y="109" style="font-size:16px">| |_) / ___ \ ___) |  _  |</text>
-<text x="34" y="128" style="font-size:16px">|____/_/   \_\____/|_| |_|</text>
+<path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v238h-840z"/>
+<text x="34" y="58" xml:space="preserve" style="font-size:24px"> ____           _____ _    _ </text>
+<text x="34" y="85" xml:space="preserve" style="font-size:24px">|  _ \   /\    / ____| |  | |</text>
+<text x="34" y="112" xml:space="preserve" style="font-size:24px">| |_) | /  \  | (___ | |__| |</text>
+<text x="34" y="139" xml:space="preserve" style="font-size:24px">|  _ &lt; / /\ \  \___ \|  __  |</text>
+<text x="34" y="166" xml:space="preserve" style="font-size:24px">| |_) / ____ \ ____) | |  | |</text>
+<text x="34" y="193" xml:space="preserve" style="font-size:24px">|____/_/    \_\_____/|_|  |_|</text>
 <text class="d" x="713.6" y="54">dev · rider</text>
 <text class="a" x="713.6" y="76">yupbash.vip</text>
-<text class="d" x="34" y="176">last login: first snow on tty/powder</text>
-<text class="g d" x="0" y="98" style="animation-delay:0s">~  ~~~   ~</text>
-<text class="g d" x="0" y="150" style="animation-delay:3.1s">~~   ~</text>
+<text class="d" x="34" y="230">last login: first snow on tty/powder</text>
+<text class="g d" x="0" y="24" style="animation-delay:0s">~  ~~~   ~</text>
 <text class="f" x="15" y="-6" opacity="0.45" style="animation-duration:7.9s;animation-delay:-5.1s">*</text>
 <text class="f" x="67" y="-6" opacity="0.45" style="animation-duration:7.3s;animation-delay:-3.7s">*</text>
 <text class="f" x="121" y="-6" opacity="0.45" style="animation-duration:7.4s;animation-delay:-0.7s">.</text>

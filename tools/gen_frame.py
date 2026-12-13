@@ -37,23 +37,24 @@ def top_round(h):
 def bottom_round(h):
     return f'<path fill="#0b0d10" d="M0 0h840v{h-12}a12 12 0 0 1-12 12h-816a12 12 0 0 1-12-12z"/>'
 
-LOGO = [r" ____    _    ____  _   _ ",
-        r"| __ )  / \  / ___|| | | |",
-        r"|  _ \ / _ \ \___ \| |_| |",
-        r"| |_) / ___ \ ___) |  _  |",
-        r"|____/_/   \_\____/|_| |_|"]
+LOGO = [r" ____           _____ _    _ ",
+        r"|  _ \   /\    / ____| |  | |",
+        r"| |_) | /  \  | (___ | |__| |",
+        r"|  _ < / /\ \  \___ \|  __  |",
+        r"| |_) / ____ \ ____) | |  | |",
+        r"|____/_/    \_\_____/|_|  |_|"]
 
 def header():
-    h = 200
-    logo = "\n".join(f'<text x="34" y="{52 + i*19}" style="font-size:16px">{l.replace("&","&amp;")}</text>' for i, l in enumerate(LOGO))
+    h = 250
+    logo = "\n".join(f'<text x="34" y="{58 + i*27}" xml:space="preserve" style="font-size:24px">{l.replace("&","&amp;").replace("<","&lt;")}</text>' for i, l in enumerate(LOGO))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{h}" viewBox="0 0 840 {h}">
 {css(h)}
 {top_round(h)}
 {logo}
 <text class="d" x="{806-11*CW:.1f}" y="54">dev · rider</text>
 <text class="a" x="{806-11*CW:.1f}" y="76">yupbash.vip</text>
-<text class="d" x="34" y="176">last login: first snow on tty/powder</text>
-{gusts([(98, 0, "~  ~~~   ~"), (150, 3.1, "~~   ~")])}
+<text class="d" x="34" y="230">last login: first snow on tty/powder</text>
+{gusts([(24, 0, "~  ~~~   ~")])}
 {flakes(16, h)}
 </svg>
 """
