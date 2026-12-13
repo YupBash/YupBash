@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="202" viewBox="0 0 840 202">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,196px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,222px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -16,7 +16,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes nudge{50%{transform:translateX(4px)}}
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
-<rect width="840" height="176" fill="#0b0d10"/>
+<rect width="840" height="202" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> ./drop-in --line=powder</text>
 <text class="d" x="34.0" y="58" xml:space="preserve">loading rider profile ...... ok</text>
 <text x="34.0" y="90" xml:space="preserve">rust       [          ]</text>
@@ -79,10 +79,12 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <text class="d" x="613.6" y="116">░</text>
 <text class="d" x="622.0" y="116">░</text>
 <text class="d" x="630.4" y="116">░</text>
-<text class="f" x="24" y="-6" opacity="0.8" style="animation-duration:10.0s;animation-delay:-8.5s">*</text>
-<text class="f" x="150" y="-6" opacity="0.8" style="animation-duration:7.2s;animation-delay:-0.3s">*</text>
-<text class="f" x="285" y="-6" opacity="0.95" style="animation-duration:12.2s;animation-delay:-3.9s">*</text>
-<text class="f" x="417" y="-6" opacity="0.6" style="animation-duration:12.7s;animation-delay:-2.6s">*</text>
-<text class="f" x="580" y="-6" opacity="0.95" style="animation-duration:11.0s;animation-delay:-10.8s">.</text>
-<text class="f" x="715" y="-6" opacity="0.45" style="animation-duration:11.2s;animation-delay:-5.7s">.</text>
+<text x="34.0" y="176" xml:space="preserve">tools      </text>
+<text class="a" x="134.8" y="176" xml:space="preserve">claude code</text>
+<text class="f" x="27" y="-6" opacity="0.8" style="animation-duration:8.8s;animation-delay:-0.4s">.</text>
+<text class="f" x="161" y="-6" opacity="0.45" style="animation-duration:12.6s;animation-delay:-12.4s">*</text>
+<text class="f" x="302" y="-6" opacity="0.6" style="animation-duration:7.7s;animation-delay:-4.2s">.</text>
+<text class="f" x="415" y="-6" opacity="0.8" style="animation-duration:11.1s;animation-delay:-8.1s">*</text>
+<text class="f" x="568" y="-6" opacity="0.45" style="animation-duration:9.8s;animation-delay:-6.0s">.</text>
+<text class="f" x="695" y="-6" opacity="0.45" style="animation-duration:8.7s;animation-delay:-4.5s">·</text>
 </svg>

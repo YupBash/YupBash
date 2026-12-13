@@ -71,7 +71,9 @@ def stack():
     for i, (lab, pct) in enumerate(LANGS):
         col, r = divmod(i, 3)
         rows.append(bar(X + col * 420, 90 + r * 26, lab, pct, 0.3 + i * 0.25))
-    return block(176, "\n".join(rows), snow=6, extra=True)
+    rows.append(line(176, f"{'tools':<11}", ""))
+    rows.append(line(176, "claude code", "a", x=X + 12 * CW))
+    return block(202, "\n".join(rows), snow=6, extra=True)
 
 
 def run_header():

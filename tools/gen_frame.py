@@ -51,7 +51,7 @@ def header():
 {css(h)}
 {top_round(h)}
 {logo}
-<text class="d" x="{806-11*CW:.1f}" y="54">dev · rider</text>
+<text class="d" x="{806-3*CW:.1f}" y="54">dev</text>
 <text class="a" x="{806-11*CW:.1f}" y="76">yupbash.vip</text>
 <text class="d" x="34" y="230">last login: first snow on tty/powder</text>
 {gusts([(24, 0, "~  ~~~   ~")])}
