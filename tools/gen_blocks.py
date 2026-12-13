@@ -106,7 +106,7 @@ BLOCKS = {
     "run-geng-fi": lambda: run_card("geng-fi", "youtube music for windows, no browser, ~25 MB of ram", "rust"),
     "run-bashsite": lambda: run_card("BashSite", "my corner of the internet: yupbash.vip", "html · js"),
     "contact-header": contact_header,
-    "btn-discord": lambda: contact_row("discord", "dm me"),
+    "btn-discord": lambda: contact_row("discord", "Bash"),
     "btn-instagram": lambda: contact_row("instagram", "@yupbash"),
     "btn-tiktok": lambda: contact_row("tiktok", "@yupbash"),
     "btn-site": lambda: contact_row("site", "yupbash.vip"),

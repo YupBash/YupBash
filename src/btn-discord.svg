@@ -12,6 +12,6 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 </style>
 <rect width="840" height="40" fill="#0b0d10"/>
 <text class="d" x="34.0" y="26" xml:space="preserve">discord   → </text>
-<text class="a" x="134.8" y="26" xml:space="preserve">dm me</text>
-<text class="f" x="27" y="-6" opacity="0.6" style="animation-duration:8.5s;animation-delay:-2.0s">.</text>
+<text class="a" x="134.8" y="26" xml:space="preserve">Bash</text>
+<text class="f" x="5" y="-6" opacity="0.6" style="animation-duration:8.0s;animation-delay:-3.2s">*</text>
 </svg>
