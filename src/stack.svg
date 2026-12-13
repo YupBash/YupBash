@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="202" viewBox="0 0 840 202">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,222px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,234px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -16,7 +16,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes nudge{50%{transform:translateX(4px)}}
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
-<rect width="840" height="202" fill="#0b0d10"/>
+<rect width="840" height="214" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> ./drop-in --line=powder</text>
 <text class="d" x="34.0" y="58" xml:space="preserve">loading rider profile ...... ok</text>
 <text x="34.0" y="90" xml:space="preserve">rust       [          ]</text>
@@ -79,12 +79,20 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <text class="d" x="613.6" y="116">░</text>
 <text class="d" x="622.0" y="116">░</text>
 <text class="d" x="630.4" y="116">░</text>
-<text x="34.0" y="176" xml:space="preserve">tools      </text>
-<text class="a" x="134.8" y="176" xml:space="preserve">claude code</text>
-<text class="f" x="27" y="-6" opacity="0.8" style="animation-duration:8.8s;animation-delay:-0.4s">.</text>
-<text class="f" x="161" y="-6" opacity="0.45" style="animation-duration:12.6s;animation-delay:-12.4s">*</text>
-<text class="f" x="302" y="-6" opacity="0.6" style="animation-duration:7.7s;animation-delay:-4.2s">.</text>
-<text class="f" x="415" y="-6" opacity="0.8" style="animation-duration:11.1s;animation-delay:-8.1s">*</text>
-<text class="f" x="568" y="-6" opacity="0.45" style="animation-duration:9.8s;animation-delay:-6.0s">.</text>
-<text class="f" x="695" y="-6" opacity="0.45" style="animation-duration:8.7s;animation-delay:-4.5s">·</text>
+<text x="34.0" y="181" xml:space="preserve">tools</text>
+<rect x="134.8" y="160" width="144.4" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
+<g transform="translate(145.8 167)"><g stroke="#8fd3ff" stroke-width="1.7" stroke-linecap="round"><line x1="9" y1="9" x2="15.27" y2="10.27"/><line x1="9" y1="9" x2="15.15" y2="14.43"/><line x1="9" y1="9" x2="11.04" y2="15.07"/><line x1="9" y1="9" x2="7.37" y2="17.04"/><line x1="9" y1="9" x2="4.76" y2="13.80"/><line x1="9" y1="9" x2="1.23" y2="11.61"/><line x1="9" y1="9" x2="2.73" y2="7.73"/><line x1="9" y1="9" x2="2.85" y2="3.57"/><line x1="9" y1="9" x2="6.96" y2="2.93"/><line x1="9" y1="9" x2="10.63" y2="0.96"/><line x1="9" y1="9" x2="13.24" y2="4.20"/><line x1="9" y1="9" x2="16.77" y2="6.39"/></g></g>
+<text x="172.8" y="181" xml:space="preserve">claude code</text>
+<rect x="291.2" y="160" width="110.8" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
+<g transform="translate(302.2 167)"><path fill="#8fd3ff" d="M12.5 1L17 3.2v11.6L12.5 17l-7.3-6.6-2.9 2.2L1 11.8V6.2l1.3-.8 2.9 2.2z"/><path fill="#0b0d10" d="M12.5 5.3L8 9l4.5 3.7z"/></g>
+<text x="329.2" y="181" xml:space="preserve">vs code</text>
+<rect x="414.0" y="160" width="77.2" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
+<g transform="translate(425.0 167)"><path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/><g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g><g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g></g>
+<text x="452.0" y="181" xml:space="preserve">git</text>
+<text class="f" x="18" y="-6" opacity="0.6" style="animation-duration:12.8s;animation-delay:-5.5s">.</text>
+<text class="f" x="166" y="-6" opacity="0.8" style="animation-duration:7.6s;animation-delay:-1.0s">*</text>
+<text class="f" x="294" y="-6" opacity="0.45" style="animation-duration:12.0s;animation-delay:-4.9s">·</text>
+<text class="f" x="433" y="-6" opacity="0.6" style="animation-duration:8.8s;animation-delay:-3.3s">*</text>
+<text class="f" x="575" y="-6" opacity="0.8" style="animation-duration:12.8s;animation-delay:-12.2s">*</text>
+<text class="f" x="704" y="-6" opacity="0.45" style="animation-duration:11.8s;animation-delay:-8.5s">.</text>
 </svg>

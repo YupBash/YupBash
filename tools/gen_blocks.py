@@ -71,9 +71,34 @@ def stack():
     for i, (lab, pct) in enumerate(LANGS):
         col, r = divmod(i, 3)
         rows.append(bar(X + col * 420, 90 + r * 26, lab, pct, 0.3 + i * 0.25))
-    rows.append(line(176, f"{'tools':<11}", ""))
-    rows.append(line(176, "claude code", "a", x=X + 12 * CW))
-    return block(202, "\n".join(rows), snow=6, extra=True)
+    rows.append(line(181, "tools"))
+    rows.append(tools_row(160))
+    return block(214, "\n".join(rows), snow=6, extra=True)
+
+
+ICONS = {
+    # monochrome, drawn in the accent colour on an 18x18 grid
+    "claude code": "".join(
+        f'<line x1="9" y1="9" x2="{9 + r * __import__("math").cos(a):.2f}" y2="{9 + r * __import__("math").sin(a):.2f}"/>'
+        for a, r in [(i * 0.5236 + 0.2, 8.2 if i % 2 else 6.4) for i in range(12)]
+    ).join(['<g stroke="#8fd3ff" stroke-width="1.7" stroke-linecap="round">', '</g>']),
+    "vs code": '<path fill="#8fd3ff" d="M12.5 1L17 3.2v11.6L12.5 17l-7.3-6.6-2.9 2.2L1 11.8V6.2l1.3-.8 2.9 2.2z"/>'
+               '<path fill="#0b0d10" d="M12.5 5.3L8 9l4.5 3.7z"/>',
+    "git": '<path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/>'
+           '<g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g>'
+           '<g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g>',
+}
+
+
+def tools_row(top):
+    x, out = X + 12 * CW, []
+    for name, icon in ICONS.items():
+        w = 52 + len(name) * CW
+        out.append(f'<rect x="{x:.1f}" y="{top}" width="{w:.1f}" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>')
+        out.append(f'<g transform="translate({x + 11:.1f} {top + 7})">{icon}</g>')
+        out.append(line(top + 21, name, x=x + 38))
+        x += w + 12
+    return "\n".join(out)
 
 
 def run_header():
