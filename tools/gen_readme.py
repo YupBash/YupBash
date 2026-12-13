@@ -1,10 +1,11 @@
 """Write README.md: one <picture> per block, dark by default, day variant for GitHub's light theme."""
 from pathlib import Path
 
-V = 14  # bump on every publish so GitHub's image cache refreshes
+V = 15  # bump on every publish so GitHub's image cache refreshes
 ROOT = Path(__file__).resolve().parent.parent
 BLOCKS = [
     ("header", "BASH — dev", None),
+    ("board", "ASCII snowboard views: top, side, front, base — bash pro 158", None),
     ("whoami", "whoami: just a random guy who likes building what he likes.", None),
     ("neofetch", "neofetch with a spinning snowflake: snow os, shell bash, study hr management (2nd year), editor claude code, status building stuff", None),
     ("stack", "Stack: rust 85%, html 7%, javascript 3%, python 2%, css 2%; cold resistance 100%, sleep schedule 404; tools: claude code, git", None),

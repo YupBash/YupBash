@@ -20,7 +20,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
 </style>
 <rect width="840" height="104" fill="#0b0d10"/>
-<g class="late" style="animation-delay:6.07s"><text class="a" x="34.0" y="30" xml:space="preserve">* BashSite</text>
+<g class="late" style="animation-delay:7.31s"><text class="a" x="34.0" y="30" xml:space="preserve">* BashSite</text>
 <text class="a nudge" x="126.4" y="30">→</text>
 <g transform="translate(151.6 19)"><path fill="#8fd3ff" d="M6 0l1.8 3.9 4.2.5-3.1 2.9.8 4.2L6 9.4 2.3 11.5l.8-4.2L0 4.4l4.2-.5z"/></g>
 <text x="168.6" y="30" xml:space="preserve">2</text>

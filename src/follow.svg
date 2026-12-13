@@ -14,6 +14,6 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
 <rect width="840" height="48" fill="#0b0d10"/>
-<g class="late" style="animation-delay:9.96s"><text x="34" y="30" xml:space="preserve">follow yupbash? <tspan class="a">[Y/n]</tspan></text></g>
-<text class="f" x="11" y="-6" opacity="0.95" style="animation-duration:10.7s;animation-delay:-8.9s">*</text>
+<g class="late" style="animation-delay:11.20s"><text x="34" y="30" xml:space="preserve">follow yupbash? <tspan class="a">[Y/n]</tspan></text></g>
+<text class="f" x="21" y="-6" opacity="0.8" style="animation-duration:11.2s;animation-delay:-9.8s">·</text>
 </svg>
