@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="48" viewBox="0 0 840 48">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
-.d{fill:#6b7480}.a{fill:#8fd3ff}
+.d{fill:#6b7480}.a{fill:#8fd3ff}.k{fill:#0b0d10}.s{fill:#d9dde3}.b{font-weight:700}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,68px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,72px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -13,7 +13,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes late{from{opacity:0}to{opacity:0}}
 @media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
-<rect width="840" height="48" fill="#0b0d10"/>
-<g class="late" style="animation-delay:11.20s"><text x="34" y="30" xml:space="preserve">follow yupbash? <tspan class="a">[Y/n]</tspan></text></g>
-<text class="f" x="21" y="-6" opacity="0.8" style="animation-duration:11.2s;animation-delay:-9.8s">·</text>
+<rect width="840" height="52" fill="#0b0d10"/>
+<g class="late" style="animation-delay:7.98s"><text x="34" y="32" xml:space="preserve">follow yupbash? <tspan class="a b">[Y/n]</tspan></text></g>
+<text class="f" x="9" y="-6" opacity="0.95" style="animation-duration:12.2s;animation-delay:-5.3s">·</text>
 </svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="74" viewBox="0 0 420 74">
+<style>/*FONT*/
+text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
+.d{fill:#6b7480}.a{fill:#8fd3ff}.k{fill:#0b0d10}.s{fill:#d9dde3}.b{font-weight:700}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,94px)}}
+.g{opacity:0;animation:gust 6s linear infinite}
+@keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
+.c{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
+</style>
+<rect width="420" height="74" fill="#0b0d10"/>
+<path fill="none" stroke="#6b7480" stroke-opacity=".65" stroke-width="1" d="M403.5 0 V74"/><g class="late" style="animation-delay:7.23s"><rect x="10.5" y="6.5" width="375" height="61" rx="8" fill="#0b0d10" stroke="#6b7480" stroke-opacity=".75"/><g transform="translate(28 25.5)"><rect x="2" y="2" width="18" height="18" rx="5.2" fill="none" stroke="#8fd3ff" stroke-width="1.9"/><circle cx="11" cy="11" r="4.3" fill="none" stroke="#8fd3ff" stroke-width="1.9"/><circle cx="16.1" cy="5.9" r="1.3" fill="#8fd3ff"/></g><text class="d" x="66.0" y="33.0" xml:space="preserve" style="font-size:11px">instagram</text><text class="b" x="66.0" y="51.0" xml:space="preserve" style="font-size:15px">@yupbash</text><g transform="translate(358 32.0)"><path fill="none" stroke="#8fd3ff" stroke-width="1.6" stroke-linecap="round" d="M1 9 9 1M3 1h6v6"/></g></g>
+<text class="f" x="27" y="-6" opacity="0.8" style="animation-duration:13.0s;animation-delay:-8.3s">*</text>
+</svg>

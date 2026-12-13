@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
-.d{fill:#6b7480}.a{fill:#8fd3ff}
+.d{fill:#6b7480}.a{fill:#8fd3ff}.k{fill:#0b0d10}.s{fill:#d9dde3}.b{font-weight:700}
 .f{animation:fall linear infinite}
 @keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,104px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
@@ -16,7 +16,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <rect width="840" height="84" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> exit</text>
 <style>@keyframes ty_exit{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(33.6px)}}</style>
-<g class="cov" style="animation:ty_exit 0.14s steps(4,end) 11.60s backwards"><rect x="143.2" y="17" width="48.0" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g><g class="late" style="animation-delay:11.95s"><text x="34.0" y="60" xml:space="preserve">Stay here.</text></g>
+<g class="cov" style="animation:ty_exit 0.14s steps(4,end) 8.28s backwards"><rect x="143.2" y="17" width="48.0" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g><g class="late" style="animation-delay:8.62s"><text x="34.0" y="60.0" xml:space="preserve">Stay here.</text></g>
 <text class="f" x="15" y="-6" opacity="0.45" style="animation-duration:8.7s;animation-delay:-2.7s">.</text>
 <text class="f" x="434" y="-6" opacity="0.95" style="animation-duration:8.3s;animation-delay:-0.8s">*</text>
 </svg>

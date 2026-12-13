@@ -1,55 +1,42 @@
-"""Generate the middle blocks (square corners) into src/. Run: python3 tools/gen_blocks.py [names...]"""
-import random
+"""Middle blocks (panels): board, about, stack, contact, follow, exit. Run: python3 tools/gen_blocks.py [names...]"""
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gen_frame import CW, css, flakes  # noqa: E402
+from gen_frame import CW  # noqa: E402
 from anim import end, late, typed  # noqa: E402
+from ui import (A, BG, DIM, LINE, X, block, esc, line, panel_bottom, panel_sides, panel_top, rich)  # noqa: E402
 
 P = Path(__file__).resolve().parent.parent / "src"
-X = 34
 
 EXTRA_CSS = """<style>
 .cell{opacity:0;animation:pop .25s ease-out forwards}
 @keyframes pop{to{opacity:1}}
-.nudge{animation:nudge 2s ease-in-out infinite}
-@keyframes nudge{50%{transform:translateX(4px)}}
-@media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
+@media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}}
 </style>"""
 
 
-def esc(s):
-    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+def panel(h, title, body, right=None, snow=5, extra_css=""):
+    """A whole panel in one image: top border with its title, sides, bottom border."""
+    return block(h, panel_top(h - 12, 16, title, right) + panel_bottom(h - 12) + body, snow=snow, extra_css=extra_css)
 
 
-def block(h, body, snow=5, extra=False):
-    random.seed(h * 31 + len(body))
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{h}" viewBox="0 0 840 {h}">
-{css(h)}{EXTRA_CSS if extra else ""}
-<rect width="840" height="{h}" fill="#0b0d10"/>
-{body}
-{flakes(snow, h) if snow else ""}
-</svg>
-"""
-
-
-def line(y, text, cls="", x=X):
-    c = f' class="{cls}"' if cls else ""
-    return f'<text{c} x="{x:.1f}" y="{y}" xml:space="preserve">{esc(text)}</text>'
-
-
-def whoami():
-    return block(96, "\n".join([
-        typed(32, "whoami"),
-        late(line(60, "just a random guy who likes building what he likes."), end("whoami") + 0.15),
-    ]), snow=4)
+def board():
+    from gen_board import ROLL_SPEC, spinner_svg
+    size, lh = 7.0, 7.7
+    cols = ROLL_SPEC["cols"]
+    x0 = (840 - cols * size * 0.6) / 2
+    top = 84
+    t = end("board")
+    art, rows = spinner_svg(x0, top, size, lh, delay=t + 0.2)
+    h = int(top + rows * lh + 30)
+    body = typed(50, "board") + late(art, t + 0.15)
+    return panel(h, [("~/", "d"), ("board", "b")], body, right=[("158 cm, twin, camber", "d")], snow=4)
 
 
 LANGS = [("rust", 85), ("html", 7), ("javascript", 3), ("python", 2), ("css", 2)]
 
 
-A, BG = "#8fd3ff", "#0b0d10"
 
 
 def glyph(x, y, ch, size, fill=BG):
@@ -89,16 +76,16 @@ def stack():
     out = []
     for i, (lab, pct) in enumerate(LANGS):
         col, r = divmod(i, 3)
-        out.append(bar(X + col * 420, 90 + r * 26, lab, pct, t + 0.5 + i * 0.15))
-    fun = [bar(X, 176, "cold resistance", 100, t + 1.3, width=16),
-           bar(X + 420, 176, "sleep schedule", 8, t + 1.45, width=16, shown="404")]
-    tools = line(223, "tools", x=X + 24) + tools_row(202)
-    rows = [typed(32, "stack"),
-            late(line(58, "loading profile ...... ok", "d"), t + 0.15),
+        out.append(bar(X + col * 420, 108 + r * 26, lab, pct, t + 0.5 + i * 0.15))
+    fun = [bar(X, 194, "cold resistance", 100, t + 1.3, width=16),
+           bar(X + 420, 194, "sleep schedule", 8, t + 1.45, width=16, shown="404")]
+    tools = line(241, "tools", x=X + 24) + tools_row(220)
+    rows = [typed(50, "stack"),
+            late(line(78, "loading profile ...... ok", "d"), t + 0.15),
             late("\n".join(out), t + 0.45),
             late("\n".join(fun), t + 1.2),
             late(tools, t + 1.8)]
-    return block(256, "\n".join(rows), snow=6, extra=True)
+    return panel(286, [("~/", "d"), ("stack", "b")], "\n".join(rows), snow=6, extra_css=EXTRA_CSS)
 
 
 ICONS = {
@@ -122,39 +109,6 @@ def tools_row(top):
         out.append(line(top + 21, name, x=x + 38))
         x += w + 12
     return "\n".join(out)
-
-
-def run_header():
-    return block(52, typed(32, "run"), snow=2)
-
-
-STAR = '<path fill="#8fd3ff" d="M6 0l1.8 3.9 4.2.5-3.1 2.9.8 4.2L6 9.4 2.3 11.5l.8-4.2L0 4.4l4.2-.5z"/>'
-
-
-def run_card(name, desc, lang, i, stars, status, tags):
-    right = 806 - len(lang) * CW
-    meta_x = X + (len(name) + 6) * CW
-    return block(104, late("\n".join([
-        line(30, f"* {name}", "a"),
-        f'<text class="a nudge" x="{X + (len(name) + 3) * CW:.1f}" y="30">→</text>',
-        f'<g transform="translate({meta_x:.1f} 19)">{STAR}</g>',
-        line(30, f"{stars}", x=meta_x + 17),
-        line(30, f"[{status}]", "d", x=meta_x + 17 + (len(str(stars)) + 2) * CW),
-        line(56, desc, "d", x=X + 2 * CW),
-        line(80, "  ".join("#" + t for t in tags), "d", x=X + 2 * CW),
-        line(30, lang, "d", x=right),
-    ]), end("run") + 0.2 + 0.3 * i), snow=3, extra=True)
-
-
-def contact_header():
-    return block(52, typed(32, "contact"), snow=2)
-
-
-def contact_row(label, handle, i):
-    return block(40, late("\n".join([
-        line(26, f"{label:<10}→ ", "d"),
-        line(26, handle, "a", x=X + 12 * CW),
-    ]), end("contact") + 0.2 + 0.18 * i), snow=1)
 
 
 INFO = [("os", "snow os (winter edition)"), ("host", "yupbash.vip"), ("shell", "bash"),
@@ -194,60 +148,60 @@ def flake_svg(x0, top, delay):
     return css + "".join(out)
 
 
-def neofetch():
-    ix = X
-    info = [f'<text x="{X}" y="70" xml:space="preserve"><tspan class="a">bash</tspan>@<tspan class="a">yupbash</tspan></text>',
-                     line(92, "-" * 12, "d", x=ix)]
+def about():
+    ix, y0 = X, 82
+    info = [f'<text x="{X}" y="{y0}" xml:space="preserve"><tspan class="a">bash</tspan>@<tspan class="a">yupbash</tspan></text>',
+            line(y0 + 20, "-" * 12, "d", x=ix)]
     for k, (key, val) in enumerate(INFO):
-        info.append(f'<text x="{ix}" y="{116 + k * 22}" xml:space="preserve"><tspan class="a">{key:<8}</tspan>  {esc(val)}</text>')
-    swatch = "".join(f'<rect x="{ix + j * 30}" y="{116 + len(INFO) * 22 - 8}" width="26" height="14" fill="{c}" {"stroke=" + chr(34) + "#6b7480" + chr(34) if c == "#0b0d10" else ""}/>'
-                     for j, c in enumerate(["#0b0d10", "#6b7480", "#d9dde3", "#8fd3ff"]))
+        info.append(f'<text x="{ix}" y="{y0 + 44 + k * 22}" xml:space="preserve"><tspan class="a">{key:<8}</tspan>  {esc(val)}</text>')
+    sy = y0 + 44 + len(INFO) * 22 - 8
+    swatch = "".join(f'<rect x="{ix + j * 30}" y="{sy}" width="26" height="14" fill="{c}" {"stroke=" + chr(34) + DIM + chr(34) if c == BG else ""}/>'
+                     for j, c in enumerate([BG, DIM, "#d9dde3", A]))
     t = end("neofetch")
-    flake = flake_svg(806 - 37 * 7.8, 60, t + 0.3)
-    return block(116 + len(INFO) * 22 + 28, "\n".join([typed(32, "neofetch"), late("".join(info) + swatch, t + 0.2), late(flake, t + 0.3)]), snow=5)
+    flake = flake_svg(806 - 37 * 7.8, 92, t + 0.3)
+    h = sy + 14 + 34
+    return panel(h, [("~/", "d"), ("about", "b")],
+                 "\n".join([typed(50, "neofetch"), late("".join(info) + swatch, t + 0.2), late(flake, t + 0.3)]), snow=5)
 
 
-TRACKS = [("come n go", "yeat"), ("kassav", "sim01"), ("babydoll", "dominic fike"), ("dnb", "gemroz")]
-SONG = 6.0  # seconds per track
+# ---------------------------------------------------------------- contact: a 2x2 grid of half-width buttons
+
+ICON = {
+    "discord": f'<path fill="{A}" d="M4.2 3.6C6 2.8 7.4 2.5 8.2 2.5l.5 1a11 11 0 0 1 4.6 0l.5-1c.8 0 2.2.3 4 1.1 1.7 2.6 2.6 5.6 2.4 9-1.5 1.2-3.1 1.9-4.6 2.3l-1-1.6c.6-.2 1.1-.5 1.6-.8l-.4-.3c-2.9 1.4-6.1 1.4-9 0l-.4.3c.5.3 1 .6 1.6.8l-1 1.6c-1.5-.4-3.1-1.1-4.6-2.3-.2-3.4.7-6.4 2.4-9z"/>'
+               f'<ellipse cx="8.1" cy="9.6" rx="1.5" ry="1.7" fill="{BG}"/><ellipse cx="13.9" cy="9.6" rx="1.5" ry="1.7" fill="{BG}"/>',
+    "instagram": f'<rect x="2" y="2" width="18" height="18" rx="5.2" fill="none" stroke="{A}" stroke-width="1.9"/>'
+                 f'<circle cx="11" cy="11" r="4.3" fill="none" stroke="{A}" stroke-width="1.9"/><circle cx="16.1" cy="5.9" r="1.3" fill="{A}"/>',
+    "tiktok": f'<path fill="{A}" d="M12.3 2h3c.3 2.3 1.7 3.8 4 4v3.1c-1.5 0-2.8-.4-4-1.2v6.3a5.6 5.6 0 1 1-5.6-5.6l.6.04v3.2l-.6-.1a2.5 2.5 0 1 0 2.6 2.5z"/>',
+    "site": f'<circle cx="11" cy="11" r="8.6" fill="none" stroke="{A}" stroke-width="1.7"/>'
+            f'<path fill="none" stroke="{A}" stroke-width="1.4" d="M2.6 11h16.8M11 2.4c-2.9 2.6-2.9 14.6 0 17.2M11 2.4c2.9 2.6 2.9 14.6 0 17.2"/>',
+}
+ARROW = f'<path fill="none" stroke="{A}" stroke-width="1.6" stroke-linecap="round" d="M1 9 9 1M3 1h6v6"/>'
+HALF_H = 74
 
 
-def now_playing():
-    t0 = end("music") + 0.3
-    period = SONG * len(TRACKS)
-    n_cells, bx, by = 48, X + 2 * CW, 108
-    w = n_cells * CW
-    groups = []
-    for i, (title, artist) in enumerate(TRACKS):
-        nt, na = TRACKS[(i + 1) % len(TRACKS)]
-        groups.append(
-            f'<g class="trk" style="animation-delay:{t0 + i * SONG:.2f}s">'
-            f'<text x="{bx:.1f}" y="80" xml:space="preserve">{esc(title)} <tspan class="d">—</tspan> <tspan class="a">{esc(artist)}</tspan></text>'
-            f'<text class="d" x="{bx:.1f}" y="164" xml:space="preserve">next: {esc(nt)} — {esc(na)}</text></g>')
-    pct = 100 / len(TRACKS)
-    return block(186, "\n".join([
-        typed(32, "music"),
-        f"""<style>
-.trk{{visibility:hidden;animation:trk {period}s steps(1,end) infinite}}
-@keyframes trk{{0%{{visibility:visible}}{pct:.3f}%{{visibility:hidden}}100%{{visibility:hidden}}}}
-.prog{{animation:prog {SONG}s linear infinite}}
-@keyframes prog{{from{{transform:translateX(0)}}to{{transform:translateX({w:.1f}px)}}}}
-@media (prefers-reduced-motion:reduce){{.trk{{animation:none}}.trk.first{{visibility:visible}}.prog{{animation:none;transform:translateX({w * 0.4:.1f}px)}}}}
-</style>""",
-        late("".join(
-            [line(56, "▶ now playing", "d", x=bx)]
-            + [g.replace('class="trk"', 'class="trk first"', 1) if k == 0 else g for k, g in enumerate(groups)]
-            + [line(by, "━" * n_cells, "a", x=bx),
-               f'<clipPath id="pb"><rect x="{bx:.1f}" y="{by - 14}" width="{w:.1f}" height="20"/></clipPath>'
-               f'<g clip-path="url(#pb)"><g class="prog" style="animation-delay:{t0:.2f}s">'
-               f'<rect x="{bx:.1f}" y="{by - 14}" width="{w:.1f}" height="20" fill="#0b0d10"/>'
-               f'<text class="d" x="{bx:.1f}" y="{by}" xml:space="preserve">{"─" * n_cells}</text></g></g>',
-               line(136, "|◀    ▶    ▶|", x=bx)]), t0 - 0.2),
-    ]), snow=3)
+def contact_head():
+    h = 76
+    t = end("contact")
+    return block(h, panel_top(h, 16, [("~/", "d"), ("contact", "b")]) + typed(52, "contact"), snow=2)
+
+
+def contact_half(side, kind, label, handle, i, last):
+    h = HALF_H + (12 if last else 0)
+    x0 = 34 if side == "left" else 10
+    w = 376
+    t = end("contact") + 0.2 + 0.15 * i
+    card = (f'<rect x="{x0 + .5}" y="6.5" width="{w - 1}" height="{HALF_H - 13}" rx="8" fill="{BG}" stroke="{DIM}" stroke-opacity=".75"/>'
+            f'<g transform="translate({x0 + 18} {HALF_H / 2 - 11.5})">{ICON[kind]}</g>'
+            + line(HALF_H / 2 - 4, label, "d", x=x0 + 56, size=11)
+            + line(HALF_H / 2 + 14, handle, "b", x=x0 + 56, size=15)
+            + f'<g transform="translate({x0 + w - 28} {HALF_H / 2 - 5})">{ARROW}</g>')
+    frame = panel_bottom(h - 12, side, w=420) if last else panel_sides(h, side == "left", side == "right", w=420)
+    return block(h, frame + late(card, t), snow=1, w=420)
 
 
 def follow():
-    t = end("contact") + 1.3
-    return block(48, late(f'<text x="{X}" y="30" xml:space="preserve">follow yupbash? <tspan class="a">[Y/n]</tspan></text>', t), snow=1)
+    t = end("contact") + 1.1
+    return block(52, late(f'<text x="{X}" y="32" xml:space="preserve">follow yupbash? <tspan class="a b">[Y/n]</tspan></text>', t), snow=1)
 
 
 def exit_():
@@ -255,22 +209,16 @@ def exit_():
 
 
 BLOCKS = {
-    "neofetch": neofetch,
-    "follow": follow,
-    "now-playing": now_playing,
-    "exit": exit_,
-    "whoami": whoami,
+    "board": board,
+    "about": about,
     "stack": stack,
-    "run-header": run_header,
-    "run-geng-fi": lambda: run_card("geng-fi", "youtube music for windows, no browser, ~25 MB of ram", "rust", 0,
-                                     3, "v0.2.23", ["windows", "discord-rpc", "in-game-overlay", "offline-playlists"]),
-    "run-bashsite": lambda: run_card("BashSite", "my corner of the internet: yupbash.vip", "html · js", 1,
-                                      2, "live", ["website", "html", "javascript"]),
-    "contact-header": contact_header,
-    "btn-discord": lambda: contact_row("discord", "Bash", 0),
-    "btn-instagram": lambda: contact_row("instagram", "@yupbash", 1),
-    "btn-tiktok": lambda: contact_row("tiktok", "@yupbash", 2),
-    "btn-site": lambda: contact_row("site", "yupbash.vip", 3),
+    "contact-head": contact_head,
+    "contact-discord": lambda: contact_half("left", "discord", "discord", "Bash", 0, False),
+    "contact-instagram": lambda: contact_half("right", "instagram", "instagram", "@yupbash", 1, False),
+    "contact-tiktok": lambda: contact_half("left", "tiktok", "tiktok", "@yupbash", 2, True),
+    "contact-site": lambda: contact_half("right", "site", "website", "yupbash.vip", 3, True),
+    "follow": follow,
+    "exit": exit_,
 }
 
 if __name__ == "__main__":

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="86" viewBox="0 0 420 86">
+<style>/*FONT*/
+text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
+.d{fill:#6b7480}.a{fill:#8fd3ff}.k{fill:#0b0d10}.s{fill:#d9dde3}.b{font-weight:700}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,106px)}}
+.g{opacity:0;animation:gust 6s linear infinite}
+@keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
+.c{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.cov{visibility:hidden}
+.late{animation:late .01s linear backwards}
+@keyframes late{from{opacity:0}to{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
+</style>
+<rect width="420" height="86" fill="#0b0d10"/>
+<path fill="none" stroke="#6b7480" stroke-opacity=".65" stroke-width="1" d="M16.5 0 V64 A10 10 0 0 0 26.5 74 H420"/><g class="late" style="animation-delay:7.38s"><rect x="34.5" y="6.5" width="375" height="61" rx="8" fill="#0b0d10" stroke="#6b7480" stroke-opacity=".75"/><g transform="translate(52 25.5)"><path fill="#8fd3ff" d="M12.3 2h3c.3 2.3 1.7 3.8 4 4v3.1c-1.5 0-2.8-.4-4-1.2v6.3a5.6 5.6 0 1 1-5.6-5.6l.6.04v3.2l-.6-.1a2.5 2.5 0 1 0 2.6 2.5z"/></g><text class="d" x="90.0" y="33.0" xml:space="preserve" style="font-size:11px">tiktok</text><text class="b" x="90.0" y="51.0" xml:space="preserve" style="font-size:15px">@yupbash</text><g transform="translate(382 32.0)"><path fill="none" stroke="#8fd3ff" stroke-width="1.6" stroke-linecap="round" d="M1 9 9 1M3 1h6v6"/></g></g>
+<text class="f" x="7" y="-6" opacity="0.95" style="animation-duration:12.8s;animation-delay:-7.5s">.</text>
+</svg>

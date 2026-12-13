@@ -11,13 +11,11 @@ A, BG = "#8fd3ff", "#0b0d10"
 
 # (key, command, how long its output takes before the next command starts)
 SEQ = [
-    ("board", "./board --views", 0.5),
-    ("whoami", "whoami", 0.35),
+    ("whoami", "whoami", 0.5),
+    ("board", "./board --spin", 0.6),
     ("neofetch", "neofetch", 0.6),
     ("stack", "./drop-in --line=powder", 1.6),
-    ("run", "git log --best-runs", 0.6),
-    ("music", "geng-fi --now-playing", 0.8),
-    ("contact", "cat contact.txt", 1.5),
+    ("contact", "cat contact.txt", 1.2),
     ("exit", "exit", 0.5),
 ]
 
@@ -35,13 +33,13 @@ def _timeline():
 TL = _timeline()
 
 
-def typed(y, key):
+def typed(y, key, x=X):
     """Prompt + command; a cover with a cursor slides right one character per step."""
     start, end, command = TL[key]
     n = len(command)
-    x0, w = X + 13 * CW, n * CW
+    x0, w = x + 13 * CW, n * CW
     esc = command.replace("&", "&amp;").replace("<", "&lt;")
-    return f"""<text x="{X}" y="{y}" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> {esc}</text>
+    return f"""<text x="{x}" y="{y}" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> {esc}</text>
 <style>@keyframes ty_{key}{{from{{visibility:visible;transform:translateX(0)}}to{{visibility:visible;transform:translateX({w:.1f}px)}}}}</style>
 <g class="cov" style="animation:ty_{key} {end - start:.2f}s steps({n},end) {start:.2f}s backwards">\
 <rect x="{x0:.1f}" y="{y - 15}" width="{w + CW + 6:.1f}" height="21" fill="{BG}"/>\

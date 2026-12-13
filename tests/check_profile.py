@@ -24,6 +24,7 @@ LINKS = {
     "https://yupbash.vip",
     "https://github.com/YupBash",
     "https://github.com/YupBash/geng-fi",
+    "https://github.com/YupBash/geng-fi/releases/latest",
     "https://github.com/YupBash/BashSite",
 }
 
@@ -75,7 +76,10 @@ def run():
             check("test_parses", False, f"{n}: {e}")
             continue
         vb = root.get("viewBox", "").split()
-        check("test_viewbox_840", len(vb) == 4 and vb[2] == "840" and root.get("width") == "840", n)
+        half = vb[2:3] == ["420"] if len(vb) == 4 else False
+        check("test_viewbox_840", len(vb) == 4 and vb[2] in ("840", "420") and root.get("width") == vb[2], n)
+        if half and README.exists():
+            check("test_half_width", f'{n}?v=' in README.read_text() and re.search(rf'{re.escape(n)}\?v=\d+" width="50%"', README.read_text()), n)
         check("test_no_external_refs", not re.search(r"(href|url\()\s*=?\s*[\"']?\s*https?:", src), n)
         check("test_no_script", "<script" not in src and "foreignObject" not in src, n)
         cmap = font_cmap(src)

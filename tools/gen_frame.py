@@ -7,7 +7,7 @@ CW = 8.4
 def css(h):
     return f"""<style>/*FONT*/
 text{{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}}
-.d{{fill:#6b7480}}.a{{fill:#8fd3ff}}
+.d{{fill:#6b7480}}.a{{fill:#8fd3ff}}.k{{fill:#0b0d10}}.s{{fill:#d9dde3}}.b{{font-weight:700}}
 .f{{animation:fall linear infinite}}
 @keyframes fall{{from{{transform:translate(0,0)}}to{{transform:translate(-46px,{h+20}px)}}}}
 .g{{opacity:0;animation:gust 6s linear infinite}}
@@ -20,10 +20,10 @@ text{{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fil
 @media (prefers-reduced-motion:reduce){{.f,.g,.c,.late{{animation:none}}.cov{{animation:none!important}}.g{{opacity:0}}}}
 </style>"""
 
-def flakes(n, h):
+def flakes(n, h, w=840):
     out = []
     for i in range(n):
-        x = round(20 + i * (820 / n) + random.uniform(-15, 15))
+        x = round(20 + i * ((w - 20) / n) + random.uniform(-15, 15))
         dur = round(random.uniform(7, 13), 1)
         delay = round(-random.uniform(0, dur), 1)
         ch = random.choice("**..·")
@@ -39,27 +39,6 @@ def top_round(h):
 
 def bottom_round(h):
     return f'<path fill="#0b0d10" d="M0 0h840v{h-12}a12 12 0 0 1-12 12h-816a12 12 0 0 1-12-12z"/>'
-
-LOGO = [r" ____           _____ _    _ ",
-        r"|  _ \   /\    / ____| |  | |",
-        r"| |_) | /  \  | (___ | |__| |",
-        r"|  _ < / /\ \  \___ \|  __  |",
-        r"| |_) / ____ \ ____) | |  | |",
-        r"|____/_/    \_\_____/|_|  |_|"]
-
-def header():
-    h = 214
-    logo = "\n".join(f'<text x="34" y="{58 + i*27}" xml:space="preserve" style="font-size:24px">{l.replace("&","&amp;").replace("<","&lt;")}</text>' for i, l in enumerate(LOGO))
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{h}" viewBox="0 0 840 {h}">
-{css(h)}
-{top_round(h)}
-{logo}
-<text class="d" x="{806-3*CW:.1f}" y="54">dev</text>
-<text class="a" x="{806-11*CW:.1f}" y="76">yupbash.vip</text>
-{gusts([(24, 0, "~  ~~~   ~")])}
-{flakes(16, h)}
-</svg>
-"""
 
 MOVES = "uu d uuuuu dd u ddd uu dddd ff uuu d uuuuuu d u dddd uu ddddd f uu d uuu dd uuuu d u ddd dd u d uu ddd uuuuu dd u dddddd uu d uuu ddd fffff"
 RIDE, PERIOD = 0.78, 16.0       # rider crosses during the first 78% of a 16 s loop
@@ -167,6 +146,5 @@ def footer():
 """
 
 if __name__ == "__main__":
-    (P / "header.svg").write_text(header())
     (P / "footer.svg").write_text(footer())
     print("ok")

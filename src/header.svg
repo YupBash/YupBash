@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
-.d{fill:#6b7480}.a{fill:#8fd3ff}
+.d{fill:#6b7480}.a{fill:#8fd3ff}.k{fill:#0b0d10}.s{fill:#d9dde3}.b{font-weight:700}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,234px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,282px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -13,16 +13,15 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes late{from{opacity:0}to{opacity:0}}
 @media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
-<path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v202h-840z"/>
-<text x="34" y="58" xml:space="preserve" style="font-size:24px"> ____           _____ _    _ </text>
-<text x="34" y="85" xml:space="preserve" style="font-size:24px">|  _ \   /\    / ____| |  | |</text>
-<text x="34" y="112" xml:space="preserve" style="font-size:24px">| |_) | /  \  | (___ | |__| |</text>
-<text x="34" y="139" xml:space="preserve" style="font-size:24px">|  _ &lt; / /\ \  \___ \|  __  |</text>
-<text x="34" y="166" xml:space="preserve" style="font-size:24px">| |_) / ____ \ ____) | |  | |</text>
-<text x="34" y="193" xml:space="preserve" style="font-size:24px">|____/_/    \_\_____/|_|  |_|</text>
-<text class="d" x="780.8" y="54">dev</text>
-<text class="a" x="713.6" y="76">yupbash.vip</text>
-<text class="g d" x="0" y="24" style="animation-delay:0s">~  ~~~   ~</text>
+<path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v250h-840z"/>
+<text class="d" x="34.0" y="72.4" xml:space="preserve" style="font-size:22px">      ╗       ╗        ╗  ╗    ╗</text><text class="d" x="34.0" y="101.5" xml:space="preserve" style="font-size:22px">  ╔══  ╗  ╔══  ╗  ╔════╝  ║    ║</text><text class="d" x="34.0" y="130.5" xml:space="preserve" style="font-size:22px">      ╔╝       ║       ╗       ║</text><text class="d" x="34.0" y="159.6" xml:space="preserve" style="font-size:22px">  ╔══  ╗  ╔══  ║╚════  ║  ╔══  ║</text><text class="d" x="34.0" y="188.6" xml:space="preserve" style="font-size:22px">      ╔╝  ║    ║       ║  ║    ║</text><text class="d" x="34.0" y="217.6" xml:space="preserve" style="font-size:22px">╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝</text><rect class="a" x="34.00" y="50.00" width="79.20" height="29.34"/><rect class="a" x="152.80" y="50.00" width="66.00" height="29.34"/><rect class="a" x="245.20" y="50.00" width="92.40" height="29.34"/><rect class="a" x="350.80" y="50.00" width="26.40" height="29.34"/><rect class="a" x="416.80" y="50.00" width="26.40" height="29.34"/><rect class="a" x="34.00" y="79.04" width="26.40" height="29.34"/><rect class="a" x="100.00" y="79.04" width="26.40" height="29.34"/><rect class="a" x="139.60" y="79.04" width="26.40" height="29.34"/><rect class="a" x="205.60" y="79.04" width="26.40" height="29.34"/><rect class="a" x="245.20" y="79.04" width="26.40" height="29.34"/><rect class="a" x="350.80" y="79.04" width="26.40" height="29.34"/><rect class="a" x="416.80" y="79.04" width="26.40" height="29.34"/><rect class="a" x="34.00" y="108.08" width="79.20" height="29.34"/><rect class="a" x="139.60" y="108.08" width="92.40" height="29.34"/><rect class="a" x="245.20" y="108.08" width="92.40" height="29.34"/><rect class="a" x="350.80" y="108.08" width="92.40" height="29.34"/><rect class="a" x="34.00" y="137.12" width="26.40" height="29.34"/><rect class="a" x="100.00" y="137.12" width="26.40" height="29.34"/><rect class="a" x="139.60" y="137.12" width="26.40" height="29.34"/><rect class="a" x="205.60" y="137.12" width="26.40" height="29.34"/><rect class="a" x="311.20" y="137.12" width="26.40" height="29.34"/><rect class="a" x="350.80" y="137.12" width="26.40" height="29.34"/><rect class="a" x="416.80" y="137.12" width="26.40" height="29.34"/><rect class="a" x="34.00" y="166.16" width="79.20" height="29.34"/><rect class="a" x="139.60" y="166.16" width="26.40" height="29.34"/><rect class="a" x="205.60" y="166.16" width="26.40" height="29.34"/><rect class="a" x="245.20" y="166.16" width="92.40" height="29.34"/><rect class="a" x="350.80" y="166.16" width="26.40" height="29.34"/><rect class="a" x="416.80" y="166.16" width="26.40" height="29.34"/><rect class="s" x="34.00" y="50.00" width="79.20" height="10.45"/><rect class="s" x="152.80" y="50.00" width="66.00" height="10.45"/><rect class="s" x="245.20" y="50.00" width="92.40" height="10.45"/><rect class="s" x="350.80" y="50.00" width="26.40" height="10.45"/><rect class="s" x="416.80" y="50.00" width="26.40" height="10.45"/><rect class="s" x="113.20" y="79.04" width="13.20" height="10.45"/><rect class="s" x="139.60" y="79.04" width="13.20" height="10.45"/><rect class="s" x="218.80" y="79.04" width="13.20" height="10.45"/><rect class="s" x="377.20" y="108.08" width="39.60" height="10.45"/>
+<text class="a" x="713.6" y="34">yupbash.vip</text>
+<text x="488" y="96" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> whoami</text>
+<style>@keyframes ty_whoami{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(50.4px)}}</style>
+<g class="cov" style="animation:ty_whoami 0.22s steps(6,end) 0.40s backwards"><rect x="597.2" y="81" width="64.8" height="21" fill="#0b0d10"/><rect x="597.2" y="83" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="late" style="animation-delay:0.77s"><text x="488.0" y="126.0" xml:space="preserve">just a random guy who likes</text><text x="488.0" y="147.0" xml:space="preserve">building what he likes.</text><text x="488.0" y="186.0" xml:space="preserve" style="font-size:13px"><tspan class="a">▸ </tspan>rust apps and websites</text><text x="488.0" y="208.0" xml:space="preserve" style="font-size:13px"><tspan class="a">▸ </tspan>hr student, 2nd year</text><text x="488.0" y="230.0" xml:space="preserve" style="font-size:13px"><tspan class="a">▸ </tspan>snowboard all winter</text></g>
+<text class="g d" x="0" y="22" style="animation-delay:0s">~  ~~~   ~</text>
+<text class="g d" x="0" y="246" style="animation-delay:2.6s">~~   ~  ~</text>
 <text class="f" x="15" y="-6" opacity="0.45" style="animation-duration:7.9s;animation-delay:-5.1s">*</text>
 <text class="f" x="67" y="-6" opacity="0.45" style="animation-duration:7.3s;animation-delay:-3.7s">*</text>
 <text class="f" x="121" y="-6" opacity="0.45" style="animation-duration:7.4s;animation-delay:-0.7s">.</text>
