@@ -159,7 +159,7 @@ def contact_row(label, handle, i):
 
 PORTRAIT = (Path(__file__).resolve().parent / "portrait.txt").read_text().rstrip("\n").split("\n")
 INFO = [("os", "snow os (winter edition)"), ("host", "yupbash.vip"), ("shell", "bash"),
-        ("uptime", "since aug 2025"), ("editor", "claude code"), ("langs", "rust, python, js"),
+        ("uptime", "since aug 2025"), ("study", "hr management, 2nd year"), ("editor", "claude code"), ("langs", "rust, python, js"),
         ("hobbies", "snowboard, video games"), ("status", "building stuff")]
 
 
@@ -171,10 +171,10 @@ def neofetch():
                      line(92, "-" * 12, "d", x=ix)]
     for k, (key, val) in enumerate(INFO):
         info.append(f'<text x="{ix}" y="{116 + k * 22}" xml:space="preserve"><tspan class="a">{key:<8}</tspan>  {esc(val)}</text>')
-    swatch = "".join(f'<rect x="{ix + j * 30}" y="{298 - 12}" width="26" height="14" fill="{c}" {"stroke=" + chr(34) + "#6b7480" + chr(34) if c == "#0b0d10" else ""}/>'
+    swatch = "".join(f'<rect x="{ix + j * 30}" y="{116 + len(INFO) * 22 - 8}" width="26" height="14" fill="{c}" {"stroke=" + chr(34) + "#6b7480" + chr(34) if c == "#0b0d10" else ""}/>'
                      for j, c in enumerate(["#0b0d10", "#6b7480", "#d9dde3", "#8fd3ff"]))
     t = end("neofetch")
-    return block(318, "\n".join([typed(32, "neofetch"), late(pic, t + 0.15), late("".join(info) + swatch, t + 0.35)]), snow=5)
+    return block(max(318, 116 + len(INFO) * 22 + 28), "\n".join([typed(32, "neofetch"), late(pic, t + 0.15), late("".join(info) + swatch, t + 0.35)]), snow=5)
 
 
 def follow():
