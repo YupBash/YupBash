@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96">
+<style>/*FONT*/
+text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
+.d{fill:#6b7480}.a{fill:#8fd3ff}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,116px)}}
+.g{opacity:0;animation:gust 6s linear infinite}
+@keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
+.c{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+</style>
+<rect width="840" height="96" fill="#0b0d10"/>
+<text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> whoami</text>
+<text x="34.0" y="60" xml:space="preserve">just a random guy who likes building what he likes.</text>
+<text class="f" x="17" y="-6" opacity="0.45" style="animation-duration:8.9s;animation-delay:-3.2s">*</text>
+<text class="f" x="235" y="-6" opacity="0.45" style="animation-duration:12.3s;animation-delay:-12.2s">·</text>
+<text class="f" x="432" y="-6" opacity="0.6" style="animation-duration:9.7s;animation-delay:-1.0s">.</text>
+<text class="f" x="648" y="-6" opacity="0.8" style="animation-duration:7.2s;animation-delay:-0.8s">*</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84">
+<style>/*FONT*/
+text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
+.d{fill:#6b7480}.a{fill:#8fd3ff}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,104px)}}
+.g{opacity:0;animation:gust 6s linear infinite}
+@keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
+.c{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+</style><style>
+.cell{opacity:0;animation:pop .25s ease-out forwards}
+@keyframes pop{to{opacity:1}}
+.nudge{animation:nudge 2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){.cell{animation:none;opacity:1}.nudge{animation:none}}
+</style>
+<rect width="840" height="84" fill="#0b0d10"/>
+<text class="a" x="34.0" y="30" xml:space="preserve">* geng-fi</text>
+<text class="a nudge" x="118.0" y="30">→</text>
+<text class="d" x="50.8" y="56" xml:space="preserve">youtube music for windows, no browser, ~25 MB of ram</text>
+<text class="d" x="772.4" y="30" xml:space="preserve">rust</text>
+<text class="f" x="33" y="-6" opacity="0.95" style="animation-duration:12.9s;animation-delay:-9.7s">·</text>
+<text class="f" x="290" y="-6" opacity="0.6" style="animation-duration:9.5s;animation-delay:-6.8s">.</text>
+<text class="f" x="579" y="-6" opacity="0.8" style="animation-duration:7.4s;animation-delay:-3.4s">*</text>
+</svg>

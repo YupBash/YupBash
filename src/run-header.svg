@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52">
+<style>/*FONT*/
+text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
+.d{fill:#6b7480}.a{fill:#8fd3ff}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,72px)}}
+.g{opacity:0;animation:gust 6s linear infinite}
+@keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
+.c{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.g,.c{animation:none}.g{opacity:0}}
+</style>
+<rect width="840" height="52" fill="#0b0d10"/>
+<text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> git log --best-runs</text>
+<text class="f" x="28" y="-6" opacity="0.45" style="animation-duration:8.4s;animation-delay:-7.9s">*</text>
+<text class="f" x="431" y="-6" opacity="0.95" style="animation-duration:10.6s;animation-delay:-5.6s">·</text>
+</svg>
