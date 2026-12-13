@@ -16,7 +16,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <rect width="840" height="52" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> cat contact.txt</text>
 <style>@keyframes ty_contact{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(126.0px)}}</style>
-<g class="cov" style="animation:ty_contact 0.54s steps(15,end) 9.60s backwards"><rect x="143.2" y="17" width="140.4" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="cov" style="animation:ty_contact 0.54s steps(15,end) 8.12s backwards"><rect x="143.2" y="17" width="140.4" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
 <text class="f" x="24" y="-6" opacity="0.45" style="animation-duration:8.5s;animation-delay:-1.8s">*</text>
 <text class="f" x="422" y="-6" opacity="0.8" style="animation-duration:12.5s;animation-delay:-2.1s">.</text>
 </svg>

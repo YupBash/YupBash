@@ -9,9 +9,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gen_frame import CW, css, flakes  # noqa: E402
-from anim import end, late, typed  # noqa: E402
+from anim import CPS, TL, end, late, typed  # noqa: E402
 
-P = Path(__file__).resolve().parent.parent / "src"
+# Archived: no longer on the profile (hard to read as a snowboard without context).
+# Kept so it can come back: move archive/showroom.svg into src/ and re-add it to anim.SEQ and gen_readme.BLOCKS.
+TL.setdefault("showroom", (0.4, 0.4 + len("./showroom --spin board") * CPS, "./showroom --spin board"))
+
+P = Path(__file__).resolve().parent.parent / "archive"
 
 COLS, ROWS = 72, 18
 FRAMES, PERIOD = 48, 9.6          # 5 fps, one full turn every 9.6 s

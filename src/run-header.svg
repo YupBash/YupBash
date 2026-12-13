@@ -16,7 +16,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <rect width="840" height="52" fill="#0b0d10"/>
 <text x="34" y="32" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> git log --best-runs</text>
 <style>@keyframes ty_run{from{visibility:visible;transform:translateX(0)}to{visibility:visible;transform:translateX(159.6px)}}</style>
-<g class="cov" style="animation:ty_run 0.68s steps(19,end) 6.36s backwards"><rect x="143.2" y="17" width="174.0" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
+<g class="cov" style="animation:ty_run 0.68s steps(19,end) 4.88s backwards"><rect x="143.2" y="17" width="174.0" height="21" fill="#0b0d10"/><rect x="143.2" y="19" width="8.4" height="16" fill="#8fd3ff"/></g>
 <text class="f" x="16" y="-6" opacity="0.95" style="animation-duration:8.7s;animation-delay:-1.0s">*</text>
 <text class="f" x="437" y="-6" opacity="0.6" style="animation-duration:7.7s;animation-delay:-1.7s">.</text>
 </svg>

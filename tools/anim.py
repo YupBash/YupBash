@@ -11,7 +11,6 @@ A, BG = "#8fd3ff", "#0b0d10"
 
 # (key, command, how long its output takes before the next command starts)
 SEQ = [
-    ("showroom", "./showroom --spin board", 0.45),
     ("whoami", "whoami", 0.35),
     ("neofetch", "neofetch", 0.6),
     ("stack", "./drop-in --line=powder", 1.6),
