@@ -83,16 +83,13 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <rect x="134.8" y="160" width="144.4" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
 <g transform="translate(145.8 167)"><g stroke="#8fd3ff" stroke-width="1.7" stroke-linecap="round"><line x1="9" y1="9" x2="15.27" y2="10.27"/><line x1="9" y1="9" x2="15.15" y2="14.43"/><line x1="9" y1="9" x2="11.04" y2="15.07"/><line x1="9" y1="9" x2="7.37" y2="17.04"/><line x1="9" y1="9" x2="4.76" y2="13.80"/><line x1="9" y1="9" x2="1.23" y2="11.61"/><line x1="9" y1="9" x2="2.73" y2="7.73"/><line x1="9" y1="9" x2="2.85" y2="3.57"/><line x1="9" y1="9" x2="6.96" y2="2.93"/><line x1="9" y1="9" x2="10.63" y2="0.96"/><line x1="9" y1="9" x2="13.24" y2="4.20"/><line x1="9" y1="9" x2="16.77" y2="6.39"/></g></g>
 <text x="172.8" y="181" xml:space="preserve">claude code</text>
-<rect x="291.2" y="160" width="110.8" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
-<g transform="translate(302.2 167)"><path fill="#8fd3ff" d="M12.5 1L17 3.2v11.6L12.5 17l-7.3-6.6-2.9 2.2L1 11.8V6.2l1.3-.8 2.9 2.2z"/><path fill="#0b0d10" d="M12.5 5.3L8 9l4.5 3.7z"/></g>
-<text x="329.2" y="181" xml:space="preserve">vs code</text>
-<rect x="414.0" y="160" width="77.2" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
-<g transform="translate(425.0 167)"><path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/><g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g><g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g></g>
-<text x="452.0" y="181" xml:space="preserve">git</text>
-<text class="f" x="18" y="-6" opacity="0.6" style="animation-duration:12.8s;animation-delay:-5.5s">.</text>
-<text class="f" x="166" y="-6" opacity="0.8" style="animation-duration:7.6s;animation-delay:-1.0s">*</text>
-<text class="f" x="294" y="-6" opacity="0.45" style="animation-duration:12.0s;animation-delay:-4.9s">·</text>
-<text class="f" x="433" y="-6" opacity="0.6" style="animation-duration:8.8s;animation-delay:-3.3s">*</text>
-<text class="f" x="575" y="-6" opacity="0.8" style="animation-duration:12.8s;animation-delay:-12.2s">*</text>
-<text class="f" x="704" y="-6" opacity="0.45" style="animation-duration:11.8s;animation-delay:-8.5s">.</text>
+<rect x="291.2" y="160" width="77.2" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>
+<g transform="translate(302.2 167)"><path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/><g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g><g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g></g>
+<text x="329.2" y="181" xml:space="preserve">git</text>
+<text class="f" x="16" y="-6" opacity="0.8" style="animation-duration:9.8s;animation-delay:-7.8s">*</text>
+<text class="f" x="145" y="-6" opacity="0.45" style="animation-duration:11.7s;animation-delay:-11.1s">.</text>
+<text class="f" x="297" y="-6" opacity="0.95" style="animation-duration:10.9s;animation-delay:-8.1s">.</text>
+<text class="f" x="444" y="-6" opacity="0.45" style="animation-duration:11.7s;animation-delay:-2.4s">·</text>
+<text class="f" x="579" y="-6" opacity="0.6" style="animation-duration:7.7s;animation-delay:-4.9s">*</text>
+<text class="f" x="707" y="-6" opacity="0.95" style="animation-duration:8.2s;animation-delay:-0.5s">*</text>
 </svg>

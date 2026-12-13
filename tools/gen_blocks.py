@@ -82,8 +82,6 @@ ICONS = {
         f'<line x1="9" y1="9" x2="{9 + r * __import__("math").cos(a):.2f}" y2="{9 + r * __import__("math").sin(a):.2f}"/>'
         for a, r in [(i * 0.5236 + 0.2, 8.2 if i % 2 else 6.4) for i in range(12)]
     ).join(['<g stroke="#8fd3ff" stroke-width="1.7" stroke-linecap="round">', '</g>']),
-    "vs code": '<path fill="#8fd3ff" d="M12.5 1L17 3.2v11.6L12.5 17l-7.3-6.6-2.9 2.2L1 11.8V6.2l1.3-.8 2.9 2.2z"/>'
-               '<path fill="#0b0d10" d="M12.5 5.3L8 9l4.5 3.7z"/>',
     "git": '<path fill="#8fd3ff" d="M9 .8L17.2 9 9 17.2.8 9z"/>'
            '<g stroke="#0b0d10" stroke-width="1.5" fill="none"><path d="M6.4 5.2l5.6 5.6M8 6.8v6"/></g>'
            '<g fill="#0b0d10"><circle cx="8" cy="12.9" r="1.6"/><circle cx="12" cy="10.8" r="1.6"/><circle cx="8" cy="6.8" r="1.4"/></g>',
