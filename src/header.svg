@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214">
 <style>/*FONT*/
 text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill:#d9dde3;white-space:pre}
 .d{fill:#6b7480}.a{fill:#8fd3ff}
 .f{animation:fall linear infinite}
-@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,270px)}}
+@keyframes fall{from{transform:translate(0,0)}to{transform:translate(-46px,234px)}}
 .g{opacity:0;animation:gust 6s linear infinite}
 @keyframes gust{0%{transform:translateX(-140px);opacity:0}12%{opacity:.7}75%{opacity:.7}100%{transform:translateX(980px);opacity:0}}
 .c{animation:blink 1.05s steps(1) infinite}
@@ -13,7 +13,7 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 @keyframes late{from{opacity:0}to{opacity:0}}
 @media (prefers-reduced-motion:reduce){.f,.g,.c,.late{animation:none}.cov{animation:none!important}.g{opacity:0}}
 </style>
-<path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v238h-840z"/>
+<path fill="#0b0d10" d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v202h-840z"/>
 <text x="34" y="58" xml:space="preserve" style="font-size:24px"> ____           _____ _    _ </text>
 <text x="34" y="85" xml:space="preserve" style="font-size:24px">|  _ \   /\    / ____| |  | |</text>
 <text x="34" y="112" xml:space="preserve" style="font-size:24px">| |_) | /  \  | (___ | |__| |</text>
@@ -22,7 +22,6 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-size:14px;fill
 <text x="34" y="193" xml:space="preserve" style="font-size:24px">|____/_/    \_\_____/|_|  |_|</text>
 <text class="d" x="780.8" y="54">dev</text>
 <text class="a" x="713.6" y="76">yupbash.vip</text>
-<text class="d" x="34" y="230">last login: first snow on tty/powder</text>
 <text class="g d" x="0" y="24" style="animation-delay:0s">~  ~~~   ~</text>
 <text class="f" x="15" y="-6" opacity="0.45" style="animation-duration:7.9s;animation-delay:-5.1s">*</text>
 <text class="f" x="67" y="-6" opacity="0.45" style="animation-duration:7.3s;animation-delay:-3.7s">*</text>

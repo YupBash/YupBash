@@ -48,7 +48,7 @@ LOGO = [r" ____           _____ _    _ ",
         r"|____/_/    \_\_____/|_|  |_|"]
 
 def header():
-    h = 250
+    h = 214
     logo = "\n".join(f'<text x="34" y="{58 + i*27}" xml:space="preserve" style="font-size:24px">{l.replace("&","&amp;").replace("<","&lt;")}</text>' for i, l in enumerate(LOGO))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{h}" viewBox="0 0 840 {h}">
 {css(h)}
@@ -56,7 +56,6 @@ def header():
 {logo}
 <text class="d" x="{806-3*CW:.1f}" y="54">dev</text>
 <text class="a" x="{806-11*CW:.1f}" y="76">yupbash.vip</text>
-<text class="d" x="34" y="230">last login: first snow on tty/powder</text>
 {gusts([(24, 0, "~  ~~~   ~")])}
 {flakes(16, h)}
 </svg>
