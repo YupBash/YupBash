@@ -1,7 +1,7 @@
 """Write README.md: one <picture> per block, dark by default, day variant for GitHub's light theme."""
 from pathlib import Path
 
-V = 6  # bump on every publish so GitHub's image cache refreshes
+V = 7  # bump on every publish so GitHub's image cache refreshes
 ROOT = Path(__file__).resolve().parent.parent
 BLOCKS = [
     ("header", "BASH — dev", None),
@@ -16,7 +16,7 @@ BLOCKS = [
     ("btn-instagram", "Instagram @yupbash", "https://www.instagram.com/yupbash"),
     ("btn-tiktok", "TikTok @yupbash", "https://www.tiktok.com/@yupbash"),
     ("btn-site", "yupbash.vip", "https://yupbash.vip"),
-    ("footer", "A snowboarder riding the ASCII mountains", None),
+    ("footer", "ASCII mountains", None),
 ]
 
 

@@ -162,7 +162,6 @@ def footer():
 {bottom_round(h)}
 {late(f'<text x="34" y="30" xml:space="preserve"><tspan class="a">bash@peak:~$</tspan> </text><rect class="c" x="{34 + 13*CW:.1f}" y="18" width="{CW}" height="16" fill="#8fd3ff"/>', TL["footer"][0])}
 {chr(10).join(lines)}
-{rider(base)}
 {gusts([(64, 1.5, "~   ~~  ~")])}
 {flakes(14, h)}
 </svg>
