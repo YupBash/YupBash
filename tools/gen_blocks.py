@@ -53,10 +53,32 @@ def whoami():
 LANGS = [("rust", 85), ("html", 7), ("javascript", 3), ("python", 2), ("css", 2)]
 
 
+A, BG = "#8fd3ff", "#0b0d10"
+
+
+def glyph(x, y, ch, size, fill=BG):
+    return f'<text x="{x}" y="{y}" style="font-size:{size}px" fill="{fill}" text-anchor="middle">{ch}</text>'
+
+
+LANG_ICONS = {
+    "rust": f'<circle cx="9" cy="9" r="6.2" fill="none" stroke="{A}" stroke-width="1.6"/>'
+            + "".join(f'<rect x="8" y="0.6" width="2" height="2.6" fill="{A}" transform="rotate({i * 45} 9 9)"/>' for i in range(8))
+            + glyph(9, 12.2, "R", 9, A),
+    "html": f'<path fill="{A}" d="M2 1h14l-1.3 14.3L9 17l-5.7-1.7z"/>' + glyph(9, 12.6, "5", 10),
+    "javascript": f'<rect x="1" y="1" width="16" height="16" rx="2.5" fill="{A}"/>' + glyph(11.3, 15, "JS", 7.5),
+    "python": f'<rect x="1.5" y="1.5" width="9.5" height="9.5" rx="3" fill="{A}"/>'
+              f'<rect x="7" y="7" width="9.5" height="9.5" rx="3" fill="none" stroke="{A}" stroke-width="1.6"/>'
+              f'<circle cx="4.6" cy="4.6" r="1.2" fill="{BG}"/><circle cx="13.4" cy="13.4" r="1.2" fill="{A}"/>',
+    "css": f'<path fill="none" stroke="{A}" stroke-width="1.5" d="M2.4 1.4h13.2l-1.2 13.7L9 16.6l-5.4-1.5z"/>' + glyph(9, 12.4, "3", 10, A),
+}
+
+
 def bar(x, y, label, pct, start):
+    icon = f'<g transform="translate({x:.1f} {y - 13}) scale(.85)">{LANG_ICONS[label]}</g>'
+    x += 24
     cells = max(1, int(pct / 10 + 0.5))
     lab = f"{label:<11}["
-    parts = [line(y, lab + " " * 10 + "]", x=x), line(y, f"{pct}%", "d", x=x + (len(lab) + 12) * CW)]
+    parts = [icon, line(y, lab + " " * 10 + "]", x=x), line(y, f"{pct}%", "d", x=x + (len(lab) + 12) * CW)]
     for i in range(10):
         cx = x + (len(lab) + i) * CW
         if i < cells:
@@ -67,11 +89,11 @@ def bar(x, y, label, pct, start):
 
 
 def stack():
-    rows = [cmd(32, "./drop-in --line=powder"), line(58, "loading rider profile ...... ok", "d")]
+    rows = [cmd(32, "./drop-in --line=powder"), line(58, "loading profile ...... ok", "d")]
     for i, (lab, pct) in enumerate(LANGS):
         col, r = divmod(i, 3)
         rows.append(bar(X + col * 420, 90 + r * 26, lab, pct, 0.3 + i * 0.25))
-    rows.append(line(181, "tools"))
+    rows.append(line(181, "tools", x=X + 24))
     rows.append(tools_row(160))
     return block(214, "\n".join(rows), snow=6, extra=True)
 
@@ -89,7 +111,7 @@ ICONS = {
 
 
 def tools_row(top):
-    x, out = X + 12 * CW, []
+    x, out = X + 24 + 12 * CW, []
     for name, icon in ICONS.items():
         w = 52 + len(name) * CW
         out.append(f'<rect x="{x:.1f}" y="{top}" width="{w:.1f}" height="32" rx="5" fill="none" stroke="#6b7480" stroke-opacity=".55"/>')
