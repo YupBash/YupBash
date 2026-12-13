@@ -116,10 +116,23 @@ INFO = [("os", "snow os (winter edition)"), ("host", "yupbash.vip"), ("shell", "
         ("hobbies", "snowboard, video games"), ("status", "building stuff")]
 
 
+FLAKE_LH = 14.8
+# the flake's top and bottom tips are '*', whose ink runs from 1.34 to 8.06 px above the baseline at 13 px
+STAR_LOW, STAR_HIGH = 1.34, 8.06
+
+
+def flake_top(y_top, y_bottom):
+    """Baseline of the flake's first row that puts its ink halfway between two borders."""
+    from gen_flake import frames
+    grid = frames()[0]
+    rows = [r for r, row in enumerate(grid) if "".join(ch for ch, _ in row).strip()]
+    return (y_top + y_bottom) / 2 - (rows[0] + rows[-1]) * FLAKE_LH / 2 + (STAR_LOW + STAR_HIGH) / 2
+
+
 def flake_svg(x0, top, delay):
     """Frames of the spinning snowflake, shown one at a time (6 s per turn)."""
     from gen_flake import FRAMES, frames
-    period, lh = 6.0, 14.8
+    period, lh = 6.0, FLAKE_LH
     out = []
     for f, grid in enumerate(frames()):
         rows = []
@@ -158,8 +171,9 @@ def about():
     swatch = "".join(f'<rect x="{ix + j * 30}" y="{sy}" width="26" height="14" fill="{c}" {"stroke=" + chr(34) + DIM + chr(34) if c == BG else ""}/>'
                      for j, c in enumerate([BG, DIM, "#d9dde3", A]))
     t = end("neofetch")
-    flake = flake_svg(806 - 37 * 7.8, 92, t + 0.3)
     h = sy + 14 + 34
+    # centred between the panel's top border (y=16) and bottom border (h-12), right edge 38 px from the frame
+    flake = flake_svg(786 - 37 * 7.8, flake_top(16, h - 12), t + 0.3)
     return panel(h, [("~/", "d"), ("about", "b")],
                  "\n".join([typed(50, "neofetch"), late("".join(info) + swatch, t + 0.2), late(flake, t + 0.3)]), snow=5)
 
