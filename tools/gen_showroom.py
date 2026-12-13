@@ -128,8 +128,6 @@ def render(theta):
             band = int(kind[-1]) if kind[-1].isdigit() else 0
             out[r][c] = ("-=+*#%"[min(5, int(lum * 4) + band)], "")
 
-    for p, n, kind in disk(theta):
-        put(p, n, kind, False)
     for p, n, kind in BOARD:
         put(p, n, kind, True)
     return out
