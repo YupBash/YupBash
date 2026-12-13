@@ -31,7 +31,7 @@ def used_chars(sources):
 
 
 def font_face(chars, path=FONT, weight=400):
-    font = TTFont(path)
+    font = TTFont(path, recalcTimestamp=False)  # keep the source date so rebuilds are byte-identical
     opts = subset.Options()
     opts.flavor = "woff2"
     opts.layout_features = []

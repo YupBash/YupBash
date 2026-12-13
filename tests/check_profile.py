@@ -60,6 +60,18 @@ def font_cmap(src):
     return set(TTFont(io.BytesIO(base64.b64decode(m.group(1)))).getBestCmap())
 
 
+def source_stamps():
+    """head.modified of the shipped TTFs: a reproducible build keeps these instead of the build time."""
+    from fontTools.ttLib import TTFont
+    return {TTFont(str(p), lazy=True)["head"].modified for p in (ROOT / "fonts").glob("*.ttf")}
+
+
+def font_stamps(src):
+    from fontTools.ttLib import TTFont
+    return [TTFont(io.BytesIO(base64.b64decode(b)))["head"].modified
+            for b in re.findall(r"data:font/woff2;base64,([A-Za-z0-9+/=]+)", src)]
+
+
 def words(text):
     return re.findall(r"[a-z]+(?: up)?", text.lower())
 
@@ -67,6 +79,7 @@ def words(text):
 def run():
     files = svgs()
     check("test_assets_exist", files, "no assets/*.svg built")
+    stamps = source_stamps()
     for f in files:
         src = f.read_text()
         n = f.name
@@ -84,6 +97,7 @@ def run():
         check("test_no_script", "<script" not in src and "foreignObject" not in src, n)
         cmap = font_cmap(src)
         check("test_font_inlined", cmap is not None and "/*FONT*/" not in src, n)
+        check("test_font_reproducible", set(font_stamps(src)) <= stamps, f"{n}: font stamped with the build time")
         if cmap is not None:
             missing = {c for c in text_chars(root) if ord(c) not in cmap}
             check("test_glyph_coverage", not missing, f"{n}: {sorted(missing)}")
